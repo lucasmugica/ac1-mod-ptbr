@@ -1,0 +1,1 @@
+Coloque aqui o EaglePatchAC1.asi e o EaglePatchAC1.ini antes de rodar o instalador. Baixe em https://github.com/Sergeanur/EaglePatch/releases

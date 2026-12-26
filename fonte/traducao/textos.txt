@@ -1,0 +1,1479 @@
+# codigo|hash do ingles|portugues. Nao mexa nos simbolos de botao (³ ¢ £ ¤ ¼ ² ¯ ± ½ ¾ µ ƒ ‰ † ‡), no %1%, no # do comeco nem no >
+00000000|00772296|Eruditos
+00000000|028ddcc9|Escapar de Agarrão
+00000000|05fe7bdd|Treino de Luta
+00000000|08d55c19|Informante: Assassinato
+00000000|0aaacfc0|Mortes em Combo
+00000000|0b198115|Jerusalém
+00000000|0b9f7e30|ACESSO LIBERADO
+00000000|0d185266|LINHA DO TEMPO DO DNA
+00000000|0d88933a|bem-vinda, Lucy
+00000000|0eac1f07|Navegar
+00000000|0f774cf6|SAÍDA - Lucy
+00000000|0fb40705|info
+00000000|108d6c04|< Bloco de Memória 3 >
+00000000|10bebf8f|Bloco de Memória
+00000000|11c2662d|selecionar
+00000000|1567aee0|por favor, ³ não desligue o console
+00000000|1a29ffe0|Pergunta?
+00000000|2150e1e7|navegar
+00000000|215148e7|ENTRADA - Lucy
+00000000|2194d703|Cidade - Jerusalém
+00000000|24366c61|Facas de Arremesso
+00000000|2553e317|Trave com ² para lutar
+00000000|2686c22d|Vigilantes
+00000000|279ceec8|Ataques Combinados
+00000000|28544346|por favor, não desligue ³ o console
+00000000|28895b73|Rolar Texto
+00000000|2ad5e9e5|Animus versão 1.28
+00000000|2dbcead8|por favor, não ³ desligue o console
+00000000|2f48db4d|LINHA DO TEMPO DO DNA
+00000000|3307f9c0|Cidade - Damasco
+00000000|33ef66fb|Pôr Marcador
+00000000|34695551|< Aperte Qualquer Botão Para Continuar >
+00000000|34ce44a5|Sair
+00000000|3621a3da|< Bloco de Memória 1 >
+00000000|3e0b92b7|Quer mesmo sair?
+00000000|3e892b4d|Selecionar
+00000000|3eef862d|Quebrar Defesa
+00000000|41a886bb|Resposta 4
+00000000|4331e898|Salvando ³ o jogo
+00000000|44a88b74|Resposta 1
+00000000|4502876e|Inspirado em eventos e personagens históricos.
+00000000|46a88e9a|Resposta 3
+00000000|4771f92f|Passo
+00000000|47a8902d|Resposta 2
+00000000|482a0984|Legenda
+00000000|4a1e411b|ENTRADA
+00000000|4d8f128b|Esquiva
+00000000|4e4fa58b|agachar
+00000000|50bdb71e|Ponto de Observação
+00000000|5255dacd|Sistema de e-mail da Abstergo
+00000000|5645e6d9|<\ GRAV >
+00000000|58a2fe89|< Bloco de Memória 4 >
+00000000|5910e4af|Bandeira do Informante
+00000000|59b4ae0b|Acessar
+00000000|5b2a8ce6|Cidade - Masyaf
+00000000|5daeb2d0|câmera de ação
+00000000|5f75aeff|<\ APERTE QUALQUER BOTÃO PARA INTERAGIR >
+00000000|60e58dae|Pergunta?
+00000000|60f1603a|Barra de Sincronização:
+00000000|627a03a2|por favor, ¢ não desligue o ³ console
+00000000|62e3ddd3|Salvando o jogo
+00000000|63994732|Escolha o destino:
+00000000|678dcbc1|\ AGUARDANDO\n  COMANDO
+00000000|6fe6881a|ACESSO NEGADO
+00000000|73cd6f76|Contra-ataques
+00000000|7641a99e|Treino de Luta
+00000000|77ac0328|\ Blocos de Memória
+00000000|78e1e1f0|\ Presente
+00000000|79d0a02b|DIGITE O SEU NOME AQUI
+00000000|7a30f92a|REDE DE E-MAIL DA ABSTERGO
+00000000|7f3cfc68|Salvar Cidadão
+00000000|81d3803d|TREINO DE LUTA
+00000000|83bc4f79|Esta obra de ficção foi concebida, desenvolvida e produzida \npor uma equipe multicultural de várias crenças e religiões.
+00000000|86f1081d|Avanço Rápido da Memória
+00000000|8a011fa8|Ativador de Movimento da Câmera
+00000000|8b67f168|Alvo
+00000000|8da84a25|AGUARDANDO\nCOMANDO
+00000000|8eaa4c20|\ ESCOLHA \n  O SEU\n  MAPA
+00000000|8eff52e2|4 - Expulse os templários de Masyaf
+00000000|91a68f86|Damasco
+00000000|92a90096|Cidade - Acre
+00000000|93ffa7c1|Memória Concluída
+00000000|9e7a513e|DIGITE A SENHA
+00000000|a0d16089|Informante: Destruir Bancas
+00000000|a484ef4d|Informante: Escolta
+00000000|a5536eb7|Marcador
+00000000|a9ea51d2|por favor, não desligue o ³console
+00000000|aa1d3f7c|Interrogatório
+00000000|ab1ad0e7|Refúgio
+00000000|adf6b18a|ITENS EXCLUÍDOS
+00000000|b2629163|Na manhã seguinte...
+00000000|b2702c73|< Bloco de Memória 6 >
+00000000|b2f18316|acalmar
+00000000|b4889482|Chegue ao Ponto Alto
+00000000|b8c03245|Fale com Al Mualim
+00000000|b9b0d396|Alvo do Informante
+00000000|ba2c5c62|Reino
+00000000|c1a50945|Carregar Bloco de Memória
+00000000|c20c223a|Bloco de Memória %1%
+00000000|c2954bc2|Voltar
+00000000|c33e4eae|MEMÓRIA
+00000000|c427c7d8|< Bloco de Memória 7 >
+00000000|c6878f21|>Ver Anexo
+00000000|c8a6b156|¢ Continuar
+00000000|ca77496f|Status:
+00000000|cded1a85|sair
+00000000|d225517e|Escuta
+00000000|d5d3a76e|>Segurar ² para Travar
+00000000|d6a869bf|Informante: Corrida nos Telhados
+00000000|db3f21aa|Outro Objetivo
+00000000|dc8483a8|Altaïr
+00000000|dc9a3ac1|\ Jerusalém
+00000000|dd0fb439|Quer viajar direto para Masyaf?
+00000000|dd16ca0a|\ Damasco
+00000000|dd85c410|ITENS EXCLUÍDOS - Lucy
+00000000|df33c79b|Aperte ‡ para SAIR
+00000000|e022b13d|>Escapar de Agarrão
+00000000|e3923a6f|Esconderijo
+00000000|e4e48cc5|Animus Versão 1.28
+00000000|e64f135a|Furto
+00000000|e7d808e9|Expulse os templários de Masyaf
+00000000|e9bbffae|< Bloco de Memória 5 >
+00000000|eb7fcbc3|O jogo salvo está corrompido e não pode ser carregado
+00000000|f767a755|contra-atacar
+00000000|f9668cd2|Memória Incompleta
+00000000|fa5a497b|Informante: Matar Arqueiros
+00000000|fc2070e4|Começar um jogo novo apaga o jogo salvo atual. Quer continuar?
+00000000|ff2fd0c0|SAÍDA
+00000000|ff73a15f|< Bloco de Memória 2 >
+00000000|ffb575f8|Líder de Projeto nº 9
+004bdebf|d6b84031|O sujeito não pode acessar esta memória no momento
+00a60638|de9af620|"Um mapa com os lugares onde o Rei Mercador colocou os guardas. Com certeza vai ser útil."
+011304c5|f5c0442c|Memória de Escuta Concluída
+01412401|e6077d5a|Volte a Masyaf e fale com\nAl Mualim
+0144149b|943ae366|Alvo de Assassinato
+016af773|ecccd5a9|Sincronizando Memória de Nível 6\nNova Arma Obtida -\nFacas de Arremesso Extras\nVocê pode praticar no pátio.
+0172622e|cf4e268e|REGISTRO\nDE MEMÓRIA
+01738c00|b452b9b0|Todos os Pontos de Observação do\nDistrito Médio de Jerusalém foram escalados.
+01bb5277|0730d892|Segure ³ e ¢ e mova ƒ\nem direção a uma parede para escalar.\nUse ƒ para se mover.
+01d08d12|dc69ea44|#\nUse os Vigilantes para sair\nda linha de visão.
+0269df61|e2811faf|#\nVocê pode colocar seus marcadores de GPS no mapa.
+02902e60|79de5967|%1%\% das Bandeiras Sarracenas coletadas em Damasco.\n\nStatus: Memória Incompleta.
+02b76f58|0adbfda1|Sibrand vai montar um bloqueio naval.
+02d6d90c|581f8bb5|Warren Vidic
+03167752|fb8008d0|Sua Investigação está completa.\nVolte ao refúgio para começar\na Memória de Assassinato.\nSe quiser, também pode fazer\nmais investigações.
+03b684c1|5f2d7380|MEMÓRIA\nLINHA DO TEMPO DO DNA
+0460875d|c49efd21|Mapa obtido: mostra a posição\nda guarda de Jerusalém durante\no funeral de Majd Addin.
+049242ff|13120520|Erro -\nO sujeito não pode acessar a memória agora.
+04cd69a8|d03ef8af|ajustes de volume
+04ee3e8d|b2bf7c99|>Opções
+04f4e767|482da66a|galopar
+04f61a93|b3b9763d|%1%\% dos Pontos de Observação do Distrito Pobre de Damasco escalados.\n\nStatus: Memória Incompleta.
+0590f120|0bbc40d8|misturar-se
+05cdacc9|9c493e13|Segure £ enquanto anda\npara afastar os civis com cuidado,\nsem que eles derrubem o que carregam.\n\nCHEGUE AO MARCADOR USANDO O EMPURRÃO LEVE.
+05e4b1da|e3f4e52e|BARRA DE SINCRONIZAÇÃO
+0607336a|aaa26292|Sincronizando Memória de Nível 2\nNova Arma Obtida -\nLâmina Curta (½)\nNova Habilidade Obtida -\nContra-Ataque Mortal\nVocê pode praticar no pátio.
+06b86b18|4fd468f9|#\nMatar um inimigo aumenta a sua sincronização.
+06bd490b|3ec7b33f|#\nAperte £ durante a queda para se agarrar\na uma beirada.
+06bea868|4e4fa58b|agachar
+06c5405b|f8e8cb8c|Nenhum dispositivo de armazenamento foi escolhido. Você não vai poder salvar o progresso sem escolher um dispositivo.
+06fb4401|9e088c56|Todos os alvos foram assassinados.\nVolte ao Informante\npara concluir esta memória.
+0720afc3|5878fbaa|"Um dos homens que Majd Addin pretende executar é um Assassino. Preciso terminar logo a minha busca e garantir que nada de mal aconteça a esse meu irmão."
+076d1b61|7e792ca3|CONCEITO DE MARIONETE
+07a8f054|a9c1aa43|MONTAR NO CAVALO
+081ab5cf|b25feb8c|>Sair do Jogo
+0824dc0a|7b638167|#\nOlhe ao redor e repare nas pessoas\nà sua volta.
+083b8d4a|81b44a21|FACAS DE ARREMESSO
+087283bd|c696ccf7|Cidade: Acre\n\nNome: Sibrand\n\nTítulo: Líder dos Cavaleiros Teutônicos\n\nLocal: Distrito do Porto
+08a9133b|699358a7|Todas as Bandeiras do Rei Ricardo do Reino foram coletadas.
+08b0c5d9|17c64e29|visão
+08c84851|ce082653|Memória: Bandeiras do Rei Ricardo
+08d01e04|312c6125|Há uma passagem que leva\naos aposentos do Rei Mercador.
+0912616d|500cab1e|Desafio do Informante: Destruir Bancas de Mercadores.
+0922ec6e|7f3cfc68|Salvar Cidadão
+0933a635|01162c5c|%1% \/ %2% cidadãos salvos\nno Distrito Médio de Acre.
+09a5aea3|a85c1e81|VISÃO DE ÁGUIA
+09c0aab2|29dce809|#\nNenhum: Anônimo\nAmarelo: Soldado distraído ou desconfiado\nVermelho: Soldado em alerta
+0a012fff|d4f73f17|AUMENTO DE NÍVEL
+0a1105ed|2bf54d74|Desafio do Informante: Matar Arqueiros sem Ser Visto.
+0a8a0daf|f092a892|Encontre Masun perto do cipreste.
+0ad283b4|396530ea|Segure ³ e ¢ e mova ƒ\npara correr parede acima.
+0b535700|b194973e|PONTO DE OBSERVAÇÃO
+0b6bd1a5|6b313eff|Chegue ao Informante\npelos telhados\nantes que o tempo acabe.
+0bc21f78|e6077d5a|Volte a Masyaf e fale com\nAl Mualim
+0bcce842|9be2611a|Aperte ²\npara iniciar a missão de Interrogatório.
+0bd5bf9d|442bee34|%1% \/ %2% Pontos de Observação\nescalados no Distrito Pobre de Jerusalém.
+0c3a066c|d225517e|Escutar
+0c670f61|5b57844b|Talal está no setor norte\nda cidade.
+0c879f13|7d55f323|"Dizem que Talal foge da luta ao primeiro sinal de problema. Este mapa que achei mostra os lugares onde ele pode se refugiar. Vai ajudar bastante se ele conseguir escapar de mim."
+0c8f9264|0af3b2eb|Bloco de Memória 4
+0ca61b4f|391c3696|>Não
+0d57ad2f|d62a8d9e|Todos os Pontos de Observação do Distrito Pobre de Damasco foram escalados.
+0da2bd82|7d7be3ac|FALHAS
+0dcf72bc|2ca2a356|Memória: Cruzes de Jerusalém
+0ddf2e2c|7252c353|"Sibrand logo vai se recolher ao seu navio particular, achando que está seguro cercado de água. Vai ser difícil chegar ao navio sem ser visto, mas vou dar um jeito."
+0de52a36|16e1cadb|L2
+0df68497|77e91ace|"A guarda de Jerusalém marcou os lugares dos cristãos no cortejo para protegê-los melhor, caso os cidadãos se ofendam com a presença deles. Este mapa mostra exatamente onde cada um vai estar, até Robert. Principalmente Robert."
+0e173373|71406762|%1%\% das Bandeiras Templárias coletadas em Acre.\n\nStatus: Memória Incompleta.
+0e62630c|45522b25|#\nArma Perdida: Lâmina Curta\n\nHabilidade Perdida: Contra-Ataque Mortal\n\nArma Perdida: Facas de Arremesso
+0eda0105|cc720f38|Todos os arqueiros foram assassinados.\nVolte ao Informante\npara concluir esta memória.
+0ef9aec6|39cf985c|TUTORIAL\nDO ANIMUS
+0f621e9d|aa1d3f7c|Interrogatório
+0fc4a7ec|fc70e0fb|Aperte ¢ ou £ ao lado do cavalo\npara montar. O cavalo vai seguir você\npor toda parte, menos dentro das cidades.
+0fd83806|036d8003|"Masun foi executado por Al Mualim por traição. Mas mesmo no fim, diante da morte, insistiu que a sua obra terrível era justa. Não sei como Robert envenenou a mente dele, e receio que ele seja só o primeiro de muitos. O templário precisa ser detido."
+107353cb|652ce7d0|"Garnier deixa os pacientes andarem livres pelos corredores da fortaleza. Ninguém, exceto os eruditos, pode entrar na área de trabalho dele. Fora os arqueiros que defendem os telhados, entrar escondido deve ser bem simples."
+109228d5|b194973e|PONTO DE OBSERVAÇÃO
+10d21183|42da0bd8|Objetivo
+11b936d3|d33e9306|Memória: Salvar Cidadãos
+11c64803|c70bfb85|Círculo
+12638fe0|4b3a3eb0|Apertar e soltar o botão rapidamente liga ou desliga o Alto Perfil. Segurar o botão muda o Alto Perfil só enquanto ele estiver pressionado.
+128c7122|5cee8a5f|%1%\% dos cidadãos do Distrito Rico de Damasco salvos.\n\nStatus: Memória Incompleta.
+12e799f8|a42fea6b|7 de setembro, 8:00
+13138f44|dba53dca|Tamir está ocupado supervisionando\na produção de armas.
+13ec4848|6313cd7e|O dispositivo de armazenamento atual não tem nenhum jogo salvo.
+13fd4eb9|a6a30612|Sair do tutorial?
+142ab62e|300c9a9c|guardar
+1466f592|37daacc3|Segure ³ e ¢ e mova ƒ\npara DISPARAR.\n\nCHEGUE AO MARCADOR ANTES DESTE HOMEM.
+1474f191|d209c131|Ponto de Observação Concluído
+148719b9|898aeb44|Aperte ¤ em ALTO PERFIL\npara atacar com a espada a cavalo.
+14a59c4a|ce0d7bb7|%1% \/ %2% cidadãos salvos\nno Distrito Rico de Acre.
+14d9b2d4|32455b54|acessar o registro de\nmemória de DNA do Animus
+14e44979|5eec99bf|Segure ³ e aperte £\nquando um inimigo tentar agarrar você\npara escapar e afastá-lo com um chute.
+14fd8c11|b9b0d396|Alvo do Informante
+1512fcf0|bcba1529|Quais são as verdadeiras intenções de Robert?
+15384a4f|738ef04c|vibração: %1%
+15746760|4a8f7521|LEMBRETE 4
+157cea70|27f5806f|#\nVocê precisa estar Anônimo para entrar no\nRefúgio dos Assassinos.
+15e6a287|52fb54e1|Glória Concluída
+15ec7a10|409638f6|>Brilho
+15ffad6e|82dbee70|#\nSaia da linha de visão e esconda-se em\nmontes de feno, jardins de telhado, bancos\nou entre os Eruditos.
+163506a6|2de6428a|ajustes\nda interface
+166ffb8c|02c0f189|Chegue a um Ponto de Observação.\n\nSegure ³ e ¢ e mova ƒ para começar\na escalar.
+16bc39bd|e91c1557|CARREGANDO
+16dcdf10|20cf8fcb|"Majd Addin gosta de dar sermão nos prisioneiros antes de executá-los. Nessa hora, ele fica de costas para a multidão. É o momento perfeito para atacar."
+1718713d|960025ba|< Memória Bloqueada >
+17255ece|a2780a89|falar
+17288195|d663bcd6|%1% \/ %2% bancas destruídas.\nDestrua todas as bancas de mercadores\ne volte ao Informante.
+17335708|cfb75103|%1%\% dos Pontos de Observação do Distrito Pobre de Acre escalados.\n\nStatus: Memória Incompleta.
+1771ed0f|90aaa180|Subiu de nível
+17938bb0|3293a94f|Falha ao atualizar a memória\nPara reiniciar, suma se estiver\nexposto ou espere alguns segundos.
+17b9cb6b|123275b8|Fale com o líder do refúgio em Acre
+17b9cb6b|cead28a3|Fale com o líder do refúgio em Acre
+17c4808a|e2516184|7 de setembro, 13:14
+17c5c460|1202a440|Robert de Sablé - Jerusalém
+17d6c917|186e9371|%1% \/ %2% Bandeiras Sarracenas\ncoletadas em Damasco.
+17e6a844|57b69387|CRÉDITOS\nDO ANIMUS
+17e6a844|e871664c|OPÇÕES\nCRÉDITOS
+17e8fc6b|5d264607|"Achei um mapa dos lugares onde os eruditos planejam queimar livros e outras fontes de conhecimento. Se Jubair escapar de mim, deve ir a um desses lugares buscar ajuda."
+1820fa5d|c4977d4f|PASSO
+185043f2|e4d52e26|Mais Sujeitos?
+1850b095|387fc3ea|#\nOs soldados perderam você de vista.\nAche um esconderijo para sumir.
+1853527e|bfc4d40f|Mapa de Damasco atualizado...
+188e751c|1aa548af|%1% \/ %2% Pontos de Observação\nescalados no Distrito Rico de Acre.
+18f357a4|1ca8cb8d|"Os reparos da cidadela estão sendo malfeitos. Segundo este mapa, uma estrutura ficou de pé e parece esquecida. Vou usar o erro deles a meu favor."
+19554736|ab1ad0e7|Refúgio
+19638e20|e41179c2|Aperte ²\npara travar a mira no alvo.
+198108c0|9d27ff5b|Falha ao salvar as opções. O dispositivo com o seu perfil de jogador foi removido.
+198308ee|8415fec3|GPS
+198d9d26|35283349|É preciso apertar o Ativador de Movimento da Câmera para mover a câmera. Aperte o Ativador antes de mover o mouse.
+1a2116e6|f0222764|ANIMUS
+1a7acef6|d4caa086|reconhecimento de\nconquistas do Animus
+1aac19a5|f646f417|Memória Desbloqueada
+1b0d2d14|3f7b024c|Segure ² para iniciar o salvamento.\nSe você atacar algum soldado antes disso,\no salvamento vai falhar.\nVolte mais tarde para tentar de novo.
+1b1e4dab|11d37ff3|%1% \/ %2% cidadãos salvos\nno Distrito Médio de Jerusalém.
+1b2eda9d|2501b3a6|Desafio do Informante: Bandeiras
+1b4b6319|e564e176|Bloco de Memória concluído.\nRepetir?
+1bb9f5a0|905deedf|Ache ajuda na cidade para escapar\ndo souk.
+1bc9c0ef|c630015f|sentar
+1c0ed350|fe1fdfe5|PERFIS DE LUTA
+1c43b26b|ee63420c|>Sair da Memória
+1c6a4ab3|250c8f7f| 
+1c6c45af|eb74e7cb|Al Mualim - Paraíso
+1c97b7a1|30498019|Warren:\n\nEu e os outros terminamos de analisar as gravações do Animus dos Sujeitos 12 a 16. Embora o Pedaço do Éden continue sendo a nossa prioridade, todos devemos seguir trabalhando para localizar e entender os demais artefatos. Tenho certeza de que você entende o nosso raciocínio. Embora o satélite deva fazer boa parte do trabalho por nós, certamente teremos de lidar com quem for imune aos seus efeitos, ou estiver protegido deles.\n\nPor favor, dê uma olhada nas nossas conclusões e me diga o que acha. Resumo abaixo:\n\n1. Pedaço do Éden (nº 3) - Parabéns pelo seu esforço contínuo para localizar outro artefato após a perda do nº 2 no Acidente do Satélite no DIA. Entendemos que o Sujeito Dezessete está com dificuldade para interagir com o Animus, o que causa atrasos. Por isso, estimamos mais 24 horas até a sua próxima atualização crítica. Enquanto isso, vamos preparar uma equipe de extração e deixá-la de prontidão. Contamos com você para obter as informações adicionais de que precisamos. Ele sabe onde estão os outros objetos, mesmo que não perceba. Você PRECISA desbloquear essa última memória, ou tudo isto terá sido em vão.\n\n2. Projeto Filadélfia - Dados obtidos com o Sujeito Doze no Animus indicam que o navio apareceu brevemente num estado futuro por cerca de 18 minutos. Não está claro se essa linha do tempo é a nossa ou se é paralela a ela. Embora tenhamos dados suficientes para reconstruir e consertar o artefato original usado no experimento, a Administração se recusou a seguir com o projeto, por receio de paradoxos. A política da empresa continua valendo: todo objeto capaz de interferir no tempo ou manipulá-lo deve ser contido. O artefato será levado para um depósito seguro.\n\n3. Incidente de Tunguska - Acredita-se agora que foi resultado direto de um ataque dos Assassinos. A estação de pesquisa foi destruída, assim como o artefato. Outros dispositivos geradores de ondas foram achados em depósito, mas no momento não temos dados suficientes para começar a pesquisa. O risco de acidente é alto demais. A Divisão de Descoberta e Aquisição de Linhagens deve tentar localizar descendentes de sobreviventes do ataque (Assassinos ou da Irmandade) para continuar a pesquisa. Ressuscitar esse tipo de tecnologia vai nos ajudar muito com quem resistir depois que o Satélite for ativado. Estamos montando uma equipe para avançar nessa área.\n\n4. Graal - Estamos retirando o Graal da nossa lista de objetivos. Não há provas suficientes da sua existência. A análise atual do Sujeito Dezessete indica que, fora o Pedaço do Éden, todos os outros artefatos ligados à figura de Cristo são recursos literários (ou derivam do Pedaço do Éden), e não objetos reais. Mesmo que o objeto exista, a sua utilidade para nós nesta fase é mínima. Os nossos recursos serão mais bem usados em outro lugar.\n\n5. Comunicadores Mitchell-Hedges - A análise dos objetos foi concluída. A boa notícia é que eles funcionam. Com isso, temos agora um canal de comunicação seguro para usar depois do lançamento. Porém, existem pouquíssimos, então só vamos entregá-los às nossas instalações mais essenciais. Você, é claro, continua com o seu.\n\nWarren, não tenho como exagerar a importância de você encerrar as coisas com o Sujeito Dezessete o quanto antes. É claro que ficamos aliviados por você parecer estar chegando à memória que buscamos, mas precisa acelerar. Tudo pelo que trabalhamos depende de você recuperar esses locais. Sem eles, não temos nada.\n\nQue o Pai da Compreensão guie você ao sucesso.\n\nA.R.
+1c99bdbd|a6300e33|EXPOSTO
+1c9f2f47|637ce372|Memória Aberta
+1ce99b03|d59541a1|LUTA, DICA 6
+1d0913e1|c63021bd|para Acre
+1dffbb13|3878863c|%1%\% dos cidadãos do Distrito Pobre de Jerusalém salvos.\n\nStatus: Memória Incompleta.
+1e0518bf|14c27aab|Assassine Abu'l Nuqoud
+1e0518bf|485870bf|Assassine Jubair
+1e22517e|fba9bc30|"O Rei Ricardo vai visitar Guilherme hoje, e é quase certo que vão discutir. Quando acabarem, Guilherme deve voltar à cidadela para remoer a raiva. Vai passar o resto do dia repreendendo os seus homens, distraído de todo o resto."
+1e442524|ffabe842|SAÍDA - %1%
+1e79d6bb|dad0fa9b|Todas as bancas foram destruídas.\nTrave no Informante\npara concluir esta memória.
+1e7effa1|278bb05d|Jubair está na Madraçal\nAl-Kallasah, cercado de\nhomens leais.
+1ec94b70|da1419b4|Você está sendo observado.\nCuidado com o que faz.
+1ee12875|c0c5fde3|Somente Teclado (Alternativo)
+1f030277|febb60a2|Separação do Quebec é Iminente:\nApós uma votação quase unânime, o Quebec planeja formalizar a sua separação do Canadá e se estabelecer como país independente, sob a liderança de um fortalecido Parti du Quebec. Acredita-se que a decisão foi provocada pela tensão crescente entre Canadá e EUA em torno do que a primeira-ministra canadense chamou de "roubo contínuo dos nossos recursos naturais por um império desesperado e em decadência". No ano passado, as forças armadas canadenses quase dobraram de tamanho, por medo de uma anexação pelo vizinho do sul. O presidente continua a tratar essas acusações como "delírios paranoicos de uma mulher desesperada para desviar a atenção dos problemas causados pela sua má liderança".\n\nCidades dos EUA Adotam Apagões Obrigatórios:\nSeguindo o exemplo do sul da Califórnia, várias grandes cidades dos EUA vão começar a testar apagões obrigatórios de energia, na tentativa de economizar eletricidade.
+1f259491|780cc5f5|%1% \/ %2% Pontos de Observação\nescalados no Distrito Rico de Damasco.
+1f324b90|062afcfe|3 de setembro, 9:13
+1f789231|7bd4a441|Segure ³ e ¢\ne mova ƒ para DISPARAR.
+1fecedbf|24599f11|MAPA
+1ff3d58a|092b01b7|3 de setembro, 9:14
+20031b85|9cce7a45|ATAQUE RÁPIDO
+2003a021|9f2a75a8|#\nPara desmontar, reduza ou pare o cavalo\ne aperte £ em BAIXO PERFIL.
+203b3e12|26b7e775|Alarme Falso
+2040487c|def78f77|Warren:\n\nTerminei o meu relatório sobre o Sujeito Dezesseis. Dê uma olhada quando tiver tempo, porque acho que ele confirma a minha opinião de que precisamos tratá-los com mais cuidado. Se não fizermos isso, só teremos mais colapsos.\n\nVou resumir por enquanto, pois sei que você deve estar ocupado. A exposição prolongada ao Animus causou um "Efeito de Sangria" na estrutura genética do Sujeito Dezesseis. O resultado foi uma mistura da memória genética com a do presente. Ele ficou incapaz de separar a própria vida da vida dos ancestrais, como vimos no incidente no quarto dele.\n\nAcredito que esse efeito é muito parecido com certas formas de personalidade múltipla e transtornos delirantes. Pessoas que dizem viver vidas passadas, ou sentir outras mentes dentro da sua, muito possivelmente passam por uma versão natural desse Efeito de Sangria. Embora os sintomas variem de um sujeito para outro, o resultado final é o mesmo: eles perdem a razão.\n\nÉ isso que acredito ter acontecido com o Sujeito Dezesseis. Um dos ancestrais dele parece ter participado de um evento importante no antigo Extremo Oriente. Os escritos que ele nos deixou na parede desafiam qualquer explicação convencional, mas ainda não estou pronta para descartá-los. Como você pediu, chamei um linguista e um historiador para pesquisá-los melhor, caso tenham algum significado. Aviso se eles descobrirem alguma coisa.\n\nMando uma cópia completa do relatório para você ver quando puder. Sei que isso não é tão importante para você, Warren, mas significaria muito para mim se você desse uma olhada e pensasse no assunto. Não precisamos forçá-los tanto. Não precisamos matá-los. Do ponto de vista puramente prático, não há por que destruir os sujeitos. Depois de mortos, o que eles sabem se perde para sempre. E nós dois sabemos como isso pode ser perigoso.\n\nObrigada pelo seu tempo!\n\n- Lucy
+20cb6b3d|bcacaca3|Aquisição Concluída
+20e84b6e|c9484f53|Trave a mira no Informante para\ncomeçar o Desafio do Informante
+20fa3c44|0ed6526c|Aperte ¤ para atacar.\nAperte ¤ de novo assim que\na espada acertar o golpe.
+210df9f0|8275b374|%1%\% das Bandeiras Teutônicas coletadas em Acre.\n\nStatus: Memória Incompleta.
+211f152b|522bacbd|Carta obtida: Sibrand não tem\nguardas nas docas do norte.
+21d1344b|75493323|levantar
+22004f38|0df07fba|FURTO
+223d7490|bc28023b|SUMIU
+224951f1|86a6ab24|Lembramos a todos que os funcionários das Indústrias Abstergo estão proibidos de comentar políticas, procedimentos e projetos da empresa. Por causa do litígio em andamento, relembramos a seção 2.15 do seu contrato de trabalho:\n\n"Você reconhece e concorda que a ABSTERGO desenvolveu essas Informações Confidenciais com investimento significativo de tempo, esforço e recursos, e que elas dão à ABSTERGO uma vantagem competitiva significativa no seu negócio. Você reconhece e concorda que a violação deste Contrato por Você causará dano irreparável à ABSTERGO, cuja extensão seria difícil de determinar, e que, em qualquer caso, uma indenização em dinheiro será insuficiente como reparação. Sendo assim, Você concorda que, em caso de violação deste Contrato por Você, a ABSTERGO terá direito a medida cautelar ou outra medida que o tribunal considere adequada, além de quaisquer outros recursos disponíveis."\n\nEm caso de dúvida, procure o seu gerente de recursos humanos.\n\nAgradecemos desde já a sua colaboração.
+22d7f594|3c43e214|Memória: Pontos de Observação
+22e120e7|d467368c|Leve Masun até Al Mualim
+22e12d1d|d7c8621c|"O trabalho de hoje pesa na minha mente. Jubair jurou que só queria evitar que o povo repetisse os erros dos antepassados. Um objetivo nobre. Ainda assim, os métodos dele eram inaceitáveis. Ele não podia continuar. Privar as pessoas de tanto conhecimento... Ele não estava salvando essa gente, e sim cegando-a. Mas matá-lo era a única solução? Devo voltar a Al Mualim com a notícia da morte de Jubair."
+22fd4c42|74fbfd2e|%1% \/ %2% alvos assassinados.\nElimine todos os alvos\ne volte ao Informante.
+232db57c|92b048c3|Um Informante tem dados úteis para a sua investigação. Encontre-o para receber uma Missão especial.
+233d70e1|3ca00725|Jubair Al Hakim
+2382d23a|2c7fa1f4|ALERTA NA CIDADE
+2385d229|04592457|Segure ²\npara falar com um cidadão salvo.
+23ad65d6|c836c6b1|Irmão Tamir:\n\nChegou a hora de preparar outra remessa. Sei que não é pouca coisa o que peço, mas fique tranquilo, a sua dedicação será recompensada. Precisaremos do bastante para pelo menos mil homens, então o apoio da guilda dos mercadores é essencial se quiser entregar no prazo. Confio que você saiba a melhor forma de convencê-los, e a quem procurar se precisar de mais dinheiro. Vamos torcer para que ele ainda não tenha gastado tudo em mais uma de suas festas luxuosas. Entre em contato quando o seu trabalho no Souk Al-Silaah terminar, e cuidaremos da distribuição aos nossos homens.\n\nQue o Pai da Compreensão o guie. \n\n-R.
+24474937|0344eb7c|Falha ao atualizar a memória\nPara reiniciar, suma se estiver\nexposto e volte ao Informante.
+249c7dfd|478f7068|LEMBRETE 7
+24ac7921|5cc6d2cc|%1% \/ %2% bancas destruídas.\nDestrua todas as bancas de mercadores e volte ao Informante.
+24b46a25|06a04944|População aprox.: 25.081
+24b46a25|1c47febc|População aprox.: 230.489
+24b46a25|4c34e4c0|População aprox.: 2.057
+24b46a25|58b7dc32|População aprox.: 246
+24b46a25|6ddbdfbe|População aprox.: 44.974
+24b46a25|8f6a0c9b|População aprox.: 45.323
+24b46a25|fe2d6c33|População aprox.: 1.925
+24d23ba5|2b41c804|Cidade: Jerusalém\n\nNome: Robert de Sablé\n\nTítulo: Líder dos Templários\n\nLocal: Funeral de Majd Addin
+2513fd06|a4bac086|Majd Addin fica de costas para\na multidão durante os discursos.
+25410372|e64f135a|Furto
+261e74fd|2f2a23db|LÂMINA NA MULTIDÃO, DICA 3
+26d1e348|16c03a3f|ESCOLHA\nO DESTINO
+274c25f9|157e89b4|Botão para Cima
+27f2cde8|81e43c46|Outro homem, no porto,\nparece ligado a Guilherme.
+28259852|3c99ad90|Adquirido: %1% %2%.
+28b53cdb|113e10aa|#\nOs Eruditos ajudam você a passar pelos guardas.\nAperte ¢ para se misturar a eles.\nProcure o ícone deles no GPS.
+28ead228|e144d0ed|EXPOSTO, DICA 4
+28fb0420|0a3ca6b4|ESCONDERIJOS
+2908a9fe|1858b63e|Mestre:\nO trabalho continua no Distrito da Corrente de Acre, mas a capacidade de Guilherme de levar isto até o fim nos preocupa. Ele leva os seus deveres a sério demais, e o povo pode rejeitá-lo quando chegar a hora. Sem a ajuda do tesouro, não podemos arriscar uma revolta, que poderia trazer o Rei de volta do campo, e aí o seu plano será em vão. Não podemos recuperar o que foi roubado sem unir os dois lados. Talvez o senhor possa preparar outro para o lugar dele, só por precaução. Receamos que o nosso homem no porto fique cada vez mais instável. Ele já fala em se afastar. Isso quer dizer que não podemos contar com ele se Guilherme cair. Diga-nos o que pretende, para que possamos cumprir. Continuamos sempre fiéis à causa.
+294da29c|e0e9c92e|Continuar sem salvar
+29a055ce|a0b57976|Escuta
+29aa5bb8|dae032d6|pós-efeitos: %1%
+29b0c0d4|0e95295c|#\nNa luta, segure ³ para usar movimentos\ndefensivos e solte para usar\nmovimentos ofensivos.
+29ce9bd5|fac5d30d|Memória: Glória
+2a012cf8|b42d0660|sombras: %1% \/ %2%
+2a5d4375|b24c96b1|Memória: Bandeiras Sarracenas
+2a7a25cf|a62bf1de|#\nQuando Exposto, segure ³ e ¢ para\ndisparar e saltar pelas bancas,\nevitando a multidão.
+2a8b3cca|9f08866a|Abu'l Nuqoud
+2a8d6ab9|af6fa7c4|segurar-se
+2aa07b32|9d595512|Investigue e encontre o traidor de Masyaf
+2aa07b32|e7d808e9|Expulse os templários de Masyaf
+2aa76b93|31d76413|O perfil de jogador atual mudou. Você vai voltar à tela de título.
+2b2ded93|ebc07ada|Bandeira Hospitalária Coletada
+2b30bdc2|d2bd67e1|#\nPreste atenção no ícone do olho.\nMisture-se para não ser Exposto.
+2b60fd6f|d5a2bbdb|Centralizar Câmera
+2b843d5b|45cc842a|inverter eixo Y: %1%
+2bb73c22|4eb5abe0|Cidadão salvo
+2bc73641|93ffa7c1|Memória Concluída
+2bcb6cc1|8bc18e9e|Furto concluído com sucesso
+2bd5ef5b|b194973e|PONTO DE OBSERVAÇÃO
+2bda757e|29ee16dc|MEMÓRIA DE ASSASSINATO
+2bf0e252|0122e4ca|>Volume dos Efeitos
+2c78abc5|cf6c75fa|Segure ²\npara iniciar a missão de Furto.
+2c925722|85e4b82f|OK
+2c98405e|60e02fad|esconder
+2cd1fa80|8f233a96|#\nPular Memória
+2ce39298|1aa843af|Analógico Dir. para a Direita
+2d01819e|d2953ce8|LUTA, DICA 5
+2d0a0647|742d40bf|#\nSTATUS SOCIAL: Sumindo (Azul).\nOs soldados procuram você, mas você está\nescondido.\nESPERE SUMIR POR COMPLETO\nANTES DE SAIR.
+2d17e1d6|9181eefa|#\nQuando Exposto, saia da linha de visão e\nesconda-se. Só saia quando o seu status\nvoltar a Anônimo.
+2d2210df|e3d0821b|Segure ²\npara tentar salvar um cidadão.
+2d2ef102|6c31b0a4|%1%\% dos Pontos de Observação do Distrito Pobre de Jerusalém escalados.\n\nStatus: Memória Incompleta.
+2d45403b|3293a94f|Falha ao atualizar a memória\nPara reiniciar, suma se estiver\nexposto ou espere alguns segundos.
+2d4585a7|30ae3d8c|#\nSegure ¤ para um ataque mais lento,\nporém mais forte. Solte depois do\nataque para repetir.
+2d666015|2cadf4ef|Investigação Concluída -
+2d73c9ef|b194973e|PONTO DE OBSERVAÇÃO
+2dc80400|31c0810f|alternar alto perfil: %1%
+2dcce16a|bec4613a|>Volume da Música
+2de6f8d3|83107ee7|Templo de Salomão
+2e5e6b1b|9d211d25|REFÚGIO FECHADO
+2e920797|4cece381|Aperte ² para entrar e sair do modo de luta.
+2ec99ec5|c061cbb6|Erro -\nStatus: Exposto. O sujeito precisa sumir para continuar.
+2ed05013|4b82eee1|"Parece que os telhados a nordeste do souk dão acesso fácil ao pátio central."
+2ee75b3b|09f3b158|Bloco de Memória 5
+2ee75b3b|0af3b2eb|Bloco de Memória 4
+2ee75b3b|0bf3b47e|Bloco de Memória 7
+2ee75b3b|0cf3b611|Bloco de Memória 6
+2ee75b3b|0df3b7a4|Bloco de Memória 1
+2ee75b3b|0ff3baca|Bloco de Memória 3
+2ee75b3b|10f3bc5d|Bloco de Memória 2
+2ee75b3b|fef63d0b|Memória Ribonucleica
+2f5adad2|364b5f18|senha
+2fb28d63|a73f5c0d|pular
+2fc2d111|a5777777|Não há espaço suficiente no dispositivo de armazenamento para criar um jogo salvo. Escolha outro dispositivo.
+2fff4242|8b37fc17|Garnier se desliga do mundo\nao redor enquanto cuida\ndos pacientes.
+303c6e56|cf866c31|Majd Addin decidiu governar\nJerusalém pelo medo.
+307383fb|c72f053c|qualidade gráfica: %1% \/ %2%
+30aa9779|3fb0dcef|Aperte † para ver o mapa.
+30c7fedc|58666ad4|Ponto de Observação Necessário -\nUm Ponto de Observação revela\na localização do refúgio e\noutras informações importantes.
+30dd70dc|6b3673b1|ALTO/BAIXO PERFIL
+31003747|68168637|"Al Mualim deu o sinal de retirada. Ele deve ter um plano. Preciso voltar a Masyaf agora mesmo e saber o que ele pretende."
+3100b3bb|2f5872dd|3 de setembro, 13:44
+318074f8|fd982460|OPÇÕES\nPERSONALIZAR
+31eae743|0b9f7e30|ACESSO LIBERADO
+31ee864c|d033ef6c|3 de setembro, 2:36
+322ecad5|af5de01c|%1% de %2% bandeiras hospitalárias encontradas em Acre
+3247d082|deecc13f|AGARRAR
+3250fb8c|ecc9e0ed|Trave a mira no alvo\npara salvar o cidadão
+327abfe0|7e9d6bc4|Botão para a Esquerda
+327ae157|3c6e190d|personalizar o controle
+328cd282|e9a4d5e9|#\nDepois de concluir um Ponto de Observação,\nvocê pode descer com um Salto de Fé.
+32e298c0|d0ccb617|BLOCO DE\nMEMÓRIA 2
+32e4a27a|61e6be1a|Não
+334c98d3|f646f417|Memória Desbloqueada
+335d3083|693c2986|Lucy
+338894dd|b2f18316|acalmar
+3405b525|ae2b45ce|ASSASSINATO FURTIVO
+34656eb7|a5b35abc|Cresce a Tensão Sobre a Perfuração na Antártida:\nOs EUA e a UE voltam a enfrentar duras críticas pela decisão de começar a construir plataformas de petróleo conjuntas no Mar de Weddell. Várias uniões supranacionais se opõem à obra, alegando que ela viola o Tratado da Antártida. A situação se complicou ainda mais com a presença de dois destróieres, que estariam na região por motivos sem relação com a construção.
+349cf877|b934c6a6|Todos os Pontos de Observação do\nDistrito Pobre de Acre foram escalados.
+356297da|89811814|Direcional para Cima
+358f5cd9|ccccafcb|BLOCO DE\nMEMÓRIA 6
+359e5338|0dfe0ed1|MEMÓRIA\nRIBONUCLEICA
+359e5338|cbccae38|BLOCO DE\nMEMÓRIA 7
+359e5338|ccccafcb|BLOCO DE\nMEMÓRIA 6
+359e5338|cdccb15e|BLOCO DE\nMEMÓRIA 5
+359e5338|ceccb2f1|BLOCO DE\nMEMÓRIA 4
+359e5338|cfccb484|BLOCO DE\nMEMÓRIA 3
+359e5338|d0ccb617|BLOCO DE\nMEMÓRIA 2
+359e5338|d1ccb7aa|BLOCO DE\nMEMÓRIA 1
+359ef487|2e33a644|Volte ao líder do refúgio
+35d56d57|3e892b4d|Select
+364713dd|875d7ff4|Vidic
+3698b1f8|e1d9a750|Analógico Esquerdo
+36dbf132|e64f135a|Furto
+370a62eb|7708028a|%1%\% dos Pontos de Observação do Distrito Rico de Jerusalém escalados.\n\nStatus: Memória Incompleta.
+371deee3|95b58ba6|#\nEscalar a fachada dos prédios\nNÃO é bem visto.\nUse escadas para chegar ao telhado\nsem chamar a atenção dos soldados.
+3768d4a8|8cbf70a3|socar
+377161c6|55d21826|Talal mantém os escravos\nnum armazém.
+3774abc7|38eb60c3|Registro de Memória atualizado.
+3821dc26|24d4c57b|Destrua %1% bancas de mercadores\ne volte ao Informante.
+3898cdd0|14cd83dc|#\nCabeça = ¼\nMão Livre = £\nMão Armada = ¤\nPernas = ¢
+38e661af|d450c4b2|atirar faca
+39089849|b186027f|Para Arsuf
+3928d2df|bd23ecf4|Aperte ½\npara escolher as Facas de Arremesso\ne aperte ¤ para arremessar.
+39c98a85|e5484758|5 de setembro, 8:36
+39ee3aa0|d777002d|Numa luta, Talal vai tentar\nflechar os inimigos.
+3a13e679|0b198115|Jerusalém
+3a1b2d08|4e1205b1|#\nAperte ¤ de novo depois que o oponente\nbloquear para ter chance de uma\nMorte em Combo.
+3a586cee|5c85f388|Desafio do Informante: Corrida nos Telhados.
+3ab88fc6|f1733ea2|#\nAperte ¤ para matar em BAIXO PERFIL ou\nsegure ³ e aperte ¤ para matar\nem ALTO PERFIL.
+3aba66a6|2e96f2a8|Todos os Pontos de Observação do Paraíso foram escalados.
+3ade29ca|7dbfceca|furtar
+3af0e210|3a467077|LÂMINA OCULTA
+3b22b8a6|fa3f67b5|Assassine todos os arqueiros sem ser visto\ne volte ao Informante\nsem ficar exposto.
+3b40a236|210c5552|MAPA\nDA MEMÓRIA
+3b782924|90fdfe7e|Mapa de Jerusalém atualizado...
+3c02fb5d|a6300e33|EXPOSTO
+3c051258|374e1932|sangue: %1%
+3c38ea69|4be1480c|Punhos
+3c3a111e|34f99d06|Recue para a Fortaleza.
+3c58a3d5|5fd8e49d|Masun - Masyaf
+3c903ff5|b6b04dcf|Aperte ¤ para ATACAR.
+3ca0cf61|01621b7c|INTERROGATÓRIO
+3ca11d94|e58886a5|Triângulo
+3cb368cc|bc3e4c6f|Carta obtida: mostra a ligação\nentre Garnier e\noutros dois homens.
+3d0b1b02|2e33a644|Volte ao líder do refúgio
+3d10847f|b2ab368e|Aperte ² para iniciar o salvamento.\nSe você atacar algum soldado antes disso,\no salvamento vai falhar.\nVolte mais tarde para tentar de novo.
+3d2a33a7|6ba68458|4 de setembro, 21:25
+3d7624a1|f7e6b6db|%1%\% dos Pontos de Observação do Distrito Médio de Jerusalém escalados.\n\nStatus: Memória Incompleta.
+3d7e2260|d6279868|Acre
+3d928384|59a70f9a|Você me disse que ela não ia ser um problema, e olha ela aí mexendo nessa merda de novo. Resolva isso, Warren. Foi você que respondeu por ela. Ela é responsabilidade sua.\n\n---------------------------------------------------------\n\nHora: 5 set - 8:37\nDe: Alan Rikkin\nPara: Lucy Stillman\nAssunto: Re: Processo nº 1394 [Leila Marino]\n\nEstarei fora do escritório a partir de 1º de setembro. Volto em 4 de outubro. Em caso de emergência, fale com a minha assistente, Aubrey Jacobs, no ramal 1003.\n\n---------------------------------------------------------\n\nHora: 5 set - 8:36\nDe: Lucy Stillman\nPara: Alan Rikkin\nAssunto: Re: Processo nº 1394 [Leila Marino]\n\nSenhor Rikkin:\n\nEspero que o senhor possa me ajudar a entender por que, mesmo cinco anos depois, ninguém quer me dizer o que aconteceu com a minha amiga. Se a preocupação é o vazamento de informações delicadas ao me contar isso... acho que o meu histórico na empresa fala por si.\n\nObrigada pela ajuda neste assunto.\n\nCordialmente,\n\nLucy Stillman
+3d9acd04|af88b5c2|#\nCom a mira travada num cidadão, use £ em\nBAIXO PERFIL para furtar.\nSó dá para furtar enquanto ele anda.
+3e1b93f4|0df07fba|FURTO
+3e52d36a|0bb8206d|FALHA AO SALVAR CIDADÃO
+3ec344b9|223798e4|Segure ²\npara iniciar a missão de Interrogatório.
+3ef923ac|436e11a5|ativador LIGADO
+3f076e85|3c4a87f9|Mestre:\n\nA situação aqui é terrível. As histórias dos Assassinos e dos seus atos malignos continuam a me atormentar. As nossas perdas nas mãos deles foram grandes, tanto em Acre quanto nas outras posses. Temo que o próximo seja eu. Pedi aos meus homens que reforçassem as patrulhas pela cidade (e principalmente no porto), mas eles têm se mostrado muito engenhosos. Será que posso confiar até nos meus homens? Quantos deles podem estar aliados ao nosso inimigo?\n\nTenho planos de ir para o mar. Assim que o meu navio estiver pronto, pretendo embarcar e partir. Talvez seja o mais seguro a fazer. Cercado de água e protegido pelos meus homens mais leais, vai ser difícil alguém se aproximar sem ser visto. Se tiver mais ordens para mim, esta é a hora de enviá-las, antes que o navio chegue.\n\nSeu na paz,\n\nIrmão S.
+3f260919|4d5d5660|"Os eruditos de Jubair são fanáticos. Andam pelas ruas chamando os cidadãos e exigindo livros e pergaminhos para queimar. Acreditam que destruir todo o conhecimento do passado vai, de algum jeito, trazer um futuro melhor. Mas melhor para quem?"
+3f299cbf|9f6ff8cc|>Sim
+3f3460e6|72b3fdfb|"Al Mualim me deu o meu primeiro alvo. O nome dele é Tamir, um mercador do mercado negro. O rafiq de Damasco foi útil, embora fale mais do que deveria. Ele sugeriu três lugares para a minha investigação: um pequeno souk a nordeste do refúgio, a madraçal a leste do refúgio, e os jardins, ao norte do refúgio."
+3f46131e|efc0c6f1|Segure ³ e ¢ e empurre ƒ\npara saltar por cima de objetos grandes.
+3f77e292|67e01ba5|Tem certeza de que quer começar um novo jogo?  Todo o progresso atual será perdido.
+3fa82d77|e2e66498|"Talal parece ser o líder de um grupo de traficantes de escravos, e ocupa uma área ao norte daqui, perto da barbacã. Mas parece mais esperto do que os que já enfrentei: fica nas sombras e manda os seus homens pagarem os guardas para fazerem vista grossa. Por mais esperto que se ache, vai ter o mesmo fim dos outros."
+3fc540af|77fdcb31|Destrua %1% bancas de mercadores\ne volte ao Informante\nantes que o tempo acabe.
+3feeec77|1778e303|Assassine todos os alvos sem ser visto\ne volte ao Informante\nsem ficar exposto.
+4039d0f7|6f284976|ESCUTA
+403b2abe|7183f6da|faca
+40586895|8f3d4631|Re: Processo nº 1394 [Leila Marino]
+40ad4453|0c044bcc|R1
+40c666af|63f89156|6 de setembro, 18:36
+40ddd1f8|17627e3f|%1% \/ %2% bandeiras encontradas em Jerusalém
+40fdb36d|ba89b992|Escolta concluída.\nTrave no Informante\npara concluir esta memória.
+417ff593|12f9e23c|"Os homens de Guilherme temem que ele esteja fadado ao fracasso, mas não ousam pedir ajuda ao Rei. Falam de um terceiro homem, que estaria no porto, mas ele também inspira pouca confiança... A incerteza domina. Ela deixa os homens paranoicos, e o meu trabalho mais difícil."
+42355797|15243f72|Carta obtida: Tamir prepara\numa grande remessa.
+4253b687|967bcc7d|INDICADOR DE TESTEMUNHAS
+4283de59|b0c75cd6|Mate todos os agressores e fale com a vítima.
+42886c4f|cbccae38|BLOCO DE\nMEMÓRIA 7
+4370f928|c630015f|sentar
+437bf185|c197c7e2|Pular
+4388ba22|0fb40705|info
+43b58b74|5543bf7c|%1% \/ %2% Investigações Concluídas.\nFaltam %3% Investigações para\nacessar a Memória de Assassinato.\nSuba em pontos de observação para achá-las.
+43dbe476|01621b7c|INTERROGATÓRIO
+43f131ca|c9da2191|%1% \/ %2% cidadãos salvos\nno Distrito Pobre de Acre.
+4466cb63|3c001700|acessar o painel de\nconfigurações do Animus
+446f202a|ffebe722|Mão Livre
+44707439|ac2a50ee|%1% \/ %2% alvos assassinados. Elimine todos os alvos e volte ao Informante.
+448153a8|b8ef5ac4|[REMETENTE DESCONHECIDO]
+44ec3c8d|3b3b76a6|escutar
+45a62bab|4979df4d|COMPORTAMENTO SOCIAL, DICA 3
+45ce41c7|352a2d4d|LÂMINA NA MULTIDÃO, DICA 5
+45d2b181|1fa13f52|Analógico Esq. para a Direita
+45e1a476|aa13b995|"Robert de Sablé e os seus homens estão em Jerusalém para o funeral de Majd Addin. Ele diz que é para promover a paz entre cristãos e muçulmanos, mas tem outra coisa em mente. Vou atacá-lo durante o cortejo e descobrir o que ele realmente pretende."
+45e5a856|cfccb484|BLOCO DE\nMEMÓRIA 3
+463bc1ad|8da84a25|AGUARDANDO\nCOMANDO
+46a03d55|640ce9b7|Memória: Guardião
+46a479a1|776e6c3e|Bandeira do Rei Ricardo Coletada
+46b27eab|be9a4495|8 de setembro, 3:13
+46b99000|066e9c1b|cancelar
+46bb9d7c|f5afe984|Disco Rígido
+46cae040|2e33a644|Volte ao líder do refúgio
+46d20347|f5635d03|Todos os Pontos de Observação do\nDistrito Médio de Acre foram escalados.
+47074e29|8b77447b|facas
+474c48c7|4d8f79da|LEMBRETE 1
+47771a6c|3e1a7d6f|#\nCom o Indicador de Testemunhas VERMELHO,\nsegure ¢ enquanto anda para passar pelos\nsoldados que procuram você.
+4796c671|d6739d52|Sibrand logo vai se recolher ao seu\nnavio particular. Essa vai ser\na hora de atacar.
+47f25d96|ed64a350|Jubair usa vestes douradas e\nluxuosas e carrega uma bolsa.
+481fea0a|41a38f07|"Os hospitalários estão trocando todos os candelabros da fortaleza. Eu poderia usá-los para andar pelas vigas do teto. Além disso, os trabalhadores parecem ter marcado alguns dos pacientes especiais de Garnier afetados pelos reparos."
+48c7fc18|df4b45c5|"Garnier se esconde atrás dos muros da fortaleza hospitalária. Duvido que os pacientes lá dentro lhe deem muita proteção. Matá-lo vai ser simples. Já entrar na fortaleza é outra história..."
+4924e8bb|89f476bc|Dessincronizado - Inocentes demais mortos (Preceito 1)\nRecarregando memória...
+49727a39|be566ba7|"Garnier se desliga do mundo ao redor enquanto cuida dos pacientes, um por um. Essa obsessão será o fim dele."
+4988281d|28a019b6|Militar
+499a2ef8|0db4d5a5|Falha ao salvar. O dispositivo de armazenamento em uso foi removido.
+49a86a2b|aa1d3f7c|Interrogatório
+49b95785|305af0fe|#\nFora da linha de visão, você pode se esconder em:\nLugar vago num banco entre duas pessoas\nMontes de feno\nJardins de telhado\nGrupos de Eruditos
+49f3a8f1|a765b200|Todos os Pontos de Observação do\nDistrito Rico de Acre foram escalados.
+4a0ff3b6|40c2d913|Sibrand está escondido no porto.
+4a26cbef|c9f79895|Mestre:\n\nEstamos perto. Logo a cidade inteira será purificada. A cada dia, mais pessoas são iluminadas e passam para a nossa causa.\n\nSe tiver mais ordens, envie-as à Madraçal Al-Kallasah. É aqui que estou morando agora, cercado pelos meus homens mais leais. Suspeito que o Assassino venha atrás de mim, como foi atrás dos outros. Não temo morrer pelas mãos dele. Só peço que espere até o nosso trabalho terminar.\n\nContinuarei a informá-lo do meu progresso.\n\nQue o Pai da Compreensão o guie,\n\nJ
+4a2f7c98|4b6aeaff|Dessincronizado - Morte\nRecarregando memória...
+4a3cd56b|8b693db2|"Guilherme se recolhe aos fundos da cidadela sempre que a autoridade do Rei Ricardo o desafia. A relação delicada entre os dois parece ter se espalhado para as tropas de cada um, o que causa bastante tensão. Suspeito que a cidadela de Guilherme esteja cheia de homens leais só a ele."
+4a7912f6|c0ada5d9|<\Local: Damasco >
+4ab796e4|72bd5761|Ataque depois que Guilherme se\nencontrar com Ricardo. Ele vai estar\ndistraído com a reunião.
+4ad3753b|17577aaa|Aperte ¼ para escutar a conversa.
+4af072da|d225517e|Escutar
+4af830bd|672e9b54|"Tamir falou de outros. Irmãos, como ele os chamou. E disse que logo eu os conheceria bem. Mais estranho ainda, ele parece conhecer os Assassinos, e falou diretamente de Al Mualim. É melhor eu conversar com o Mestre sobre isso."
+4af9ce24|213d4265|#\nTutorial Concluído
+4b3ae712|db44c77b|EXPOSTO, DICA 2
+4b7e6205|ee63420c|>Sair da Memória
+4bae76dc|5e318c76|Desafio do Informante
+4bb3e303|a1ad1ab1|Aperte ²\npara falar com um cidadão salvo.
+4bda39c4|2dd9ed5b|"Majd Addin era louco. Matava porque gostava. Jerusalém está livre do reinado dele, e a minha missão foi cumprida. Embora pareça tê-los traído, ele dizia pertencer à mesma irmandade dos outros que matei. Que irmandade é essa? Por que querem controlar as cidades? Al Mualim vai ter respostas, ele precisa ter."
+4be31c8c|81921903|#\nSTATUS SOCIAL: Sumiu, Anônimo (Verde).\nVocê sumiu e agora é anônimo.\n\nSAIA DO ESCONDERIJO.
+4bf6389d|bc9bc26f|Todos os Pontos de Observação do Reino foram escalados.
+4c7ffbae|d6a6dc40|Sente num banco próximo\ne trave a mira no alvo\npara começar a escutar
+4d0604dd|250c8228|4 de setembro, 12:30
+4d14d6ef|d6279868|Acre
+4d1c1d9e|c1721e2c|#\nVocê precisa enfraquecer o oponente\nantes de fazer uma Morte em Combo.
+4d22e1dd|9e67eba8|Srta. Stillman,\n\nSinto muito, mas não tenho autorização para falar sobre essa funcionária nem sobre as circunstâncias da saída dela da empresa.\n---------------------------------------------------------\n\nHora: 4 set - 7:48\nDe: Lucy Stillman\nPara: Nancy Nilop\nAssunto: Leila Marino\n\nCara Nancy,\n\nEscrevo para perguntar sobre a morte de uma ex-funcionária chamada Leila Marino. Não sei se você já trabalhava aqui na época (setembro de 2007). Parece que houve algum tipo de acidente, mas não consigo achar nenhuma informação sobre o assunto.\n\nO escritório do legista disse que o arquivo dela foi lacrado. Se foi suicídio, por que essa informação é considerada tão delicada?\n\nAtenciosamente,\n\nLucy Stillman
+4d410008|2528c1ef|sair do Animus
+4d4b754d|66e248cb|L1
+4db459ed|eea6b3b3|Proteja o Informante quando ele for atacado.\nOs guardas vão se voltar contra quem os ataca, e não contra o Informante.
+4dbf1f75|5645a531|para o Reino
+4e69fe7c|a88bf413|sacar
+4ebeef52|c93afdfc|Jubair faz reuniões diárias\n na madraçal.
+4ed1b4a4|d895465a|LUTA, DICA 3
+4f22c841|f6e337bc|assassinar
+4f292ead|5619a622|#\nPrédios com uma águia voando em\ncírculos são Pontos de Observação.\nSuba até o topo para examinar a área.
+4f507d27|86408db9|"Dizem que Majd Addin chegou ao cargo por meios escusos. Deve ser verdade, pois os que o antecederam tiveram todos um fim misterioso e prematuro. Os homens que me contaram isso levavam um mapa da execução de hoje. Ela vai acontecer perto da borda oeste do Templo de Salomão."
+4f5eeaaa|d8511912|#\nNa fortaleza, armas só são permitidas\nna arena de treino.
+4f8445aa|db0710e9|"Os alunos de Jubair descobriram onde a esposa dele escondeu alguns livros que deveriam ser destruídos. Os alunos acham que o mestre vai querer queimar esses documentos pessoalmente. Essa queima vai acontecer num pequeno parque."
+4f8f64b8|c85e90a0|"Jubair declarou que todos os textos de Damasco devem ser destruídos. Diz que as páginas só guardam mentiras e que as palavras corrompem a mente dos homens. Ele prega isso aos alunos, e eles o apoiam sem questionar. Eles se encontram todos os dias na Madraçal Al-Kallasah. Outra dessas reuniões está para acontecer. Eu também vou. Não para ouvir essa loucura, mas para acabar com ela."
+5017603f|07db9fb2|Sair do Tutorial?
+5019a3d1|cf0e03a9|O Informante está no telhado.\nCorra até ele antes que o tempo acabe.
+5048c903|84638075|Re: porta da sala de reunião
+509e84a5|1f387954|bem-vindo, Líder de Projeto nº 9
+50bca7c5|70ad89b9|A fonte no meio\ndo pátio pode\nser escalada.
+50e5385c|be06ba6b|"Guilherme de Montferrat, senhor de Acre, está no Distrito da Corrente, que anda muito vigiado. Para saber como chegar até ele, devo investigar o mercado em frente aos portões da cidadela de Ricardo, a sudoeste do refúgio, a Catedral da Santa Cruz, também a sudoeste do refúgio, e, a oeste, a divisa entre o Distrito da Corrente e o hospitalário."
+5115a33b|3293a94f|Falha ao atualizar a memória\nPara reiniciar, suma se estiver\nexposto ou espere alguns segundos.
+51515168|42a76a1c|Teclado e Mouse (2 Botões)
+51683454|7c57acec|Mapa atualizado. Aperte † para ver detalhes.
+51757cdc|73fbfa29|Em Baixo Perfil, segure £\npara furtar alguém que está andando.
+51e7b041|8eabd7c4|Interrogatório concluído com sucesso
+51f7dcf1|007a78bf|Memória: Matar Todos os Templários
+52766fe2|4d7abab5|ANIMUS\nVIP
+52775c12|0df07fba|FURTO
+528ad99c|c8c3522c|"A melhor hora para atacar o Rei Mercador é quando ele falar aos convidados. O momento pode ser breve, mas é tudo de que vou precisar."
+5298f1b7|577b3f51|quantidade de pessoas\nna multidão: %1%
+52a980c5|74332c14|"O meu mestre está morto, e muitos outros com ele, amigos e inimigos. Mas a tempestade passou, embora o orgulho ainda possa segurar as nuvens por mais algum tempo. De uma coisa tenho certeza: com Robert e Al Mualim mortos, os exércitos sarraceno e cruzado vão baixar as armas e desistir desta guerra sem sentido. Livres das manipulações e tramas de homens perversos, Saladino e Ricardo vão descobrir que têm mais em comum do que pensam. A paz vai voltar à terra. E se eles se desviarem de novo? Então os meus irmãos e eu faremos o que for preciso para pôr as coisas no lugar... Masyaf está quieta agora, acariciada pelos ventos que cruzam o vale. O que é isto que seguro, capaz de dobrar a mente dos homens? Não é maior que uma maçã, mas tem mais poder que qualquer arma que já conheci. Vi o mal que até um pequeno contato com ela causa. Eu deveria destruí-la... Mas algo detém a minha mão. Não. Vou guardá-la mais um pouco e ver o que ela pode me ensinar. Talvez possa ser usada para o bem. Ou foi isso que os outros pensaram quando a seguraram? É esse o poder dela, então? Transformar nobreza em crueldade? Não sei o que o futuro guarda para nenhum de nós, mas sei que os assassinos que restam vão precisar de orientação. Preciso cuidar deles. Ajudar a curar as suas feridas. Vamos marchar juntos para o futuro, e sair mais fortes do que antes. Se quisermos vencer, se quisermos reconstruir, precisamos ter cuidado para não repetir os erros de quem veio antes. Precisamos ser vigilantes, sempre atentos ao passado..."
+530bc748|a4e19aee|Analógico Dir. para Cima
+5328e2c3|2b6f17c2|%1%\% dos cidadãos do Distrito Rico de Jerusalém salvos.\n\nStatus: Memória Incompleta.
+5348ce92|25e1c475|Mão Armada
+534f7a3d|50bdb71e|Ponto de Observação
+53678a9e|d23835f1|ASSASSINATO
+53938945|c1013be2|%1% \/ %2% bandeiras encontradas em Masyaf
+540b7605|f95efc12|Centenas de Internados Após Escândalo da Água Adulterada:\nA Abstergo Holdings é acusada de manipular em segredo a água de uma pequena cidade para testar uma droga sintética conhecida internamente como Novo Flúor.\n\nPaís Lamenta o Fim do Último Estúdio de Cinema:\nHoje foi um dia histórico, com o fechamento do último estúdio de cinema do país. A ascensão dos videogames, somada à pirataria desenfreada, é apontada como a principal causa do seu fim.
+543a4077|69c3390a|Sibrand
+54538c1b|c3583339|"Só uma coisa é mais perigosa que um marinheiro bêbado: um que também está com raiva. Distrações assim vão dificultar o meu trabalho. Devo evitar esses encrenqueiros a todo custo."
+545db80e|cad4497d|para Masyaf
+549214d3|8c12f491|Segure ² para travar a mira,\ndepois aperte ¤ para atacar.
+54c7793c|ada7caaa|CORRER
+54e10b3c|331fd8ef|#\nSegure ³ para defender os ataques.\nEsta é uma postura defensiva.
+54e2c8b3|f3a8323f|Botão para Baixo
+550b3d24|510df121|"Talal inspeciona os escravos todos os dias. Este mapa mostra claramente a posição dos guardas pessoais dele. Essa informação vai ser valiosa."
+559a3d56|123e0ebc|"Chegar até Robert pode ser difícil, com tantos guardas em volta. Se eu me juntasse a um grupo de eruditos, seria muito mais fácil alcançá-lo."
+55c37d3f|ab454010|"Talal. Sei pouco sobre ele, e Malik relutou em me ajudar. Mesmo assim, citou três lugares onde posso começar a busca. Ao sul do refúgio, nos mercados entre os distritos muçulmano e judeu. Ao norte do refúgio, perto da mesquita. E a leste do refúgio, em frente à Igreja de Santa Ana."
+55dfe544|ac5ffad0|sair do jogo
+5621149c|aebcc241|%1% \/ %2% Cruzes de Jerusalém\ncoletadas em Jerusalém.
+56572b0a|233e6054|"O meu próximo alvo é Garnier de Naplouse, Grão-Mestre dos Cavaleiros Hospitalários. Pela posição dele na Ordem, deve morar no distrito hospitalário. O rafiq sugeriu três lugares para investigar: os jardins públicos ao norte do refúgio, o mercado a noroeste do refúgio, e a Igreja de Maria de Josafá, a oeste do refúgio."
+568046dc|d13f32f6|ERUDITOS
+569692db|06cb6c4f|Você sumiu.\nJá é seguro sair.
+569c3a2a|0fec8789|>Volume das Vozes
+56d7786a|b6eab851|Desafio do Informante: Destruir Bancas de Mercadores
+5719eb9d|ba6f1a51|Fale com o líder do refúgio em Damasco
+5721b9a5|6b91f76f|Templários
+574400b1|43fee360|DEFENDER
+57708940|31ebf345|O mouse move a câmera o tempo todo. Não é preciso usar o Ativador de Movimento da Câmera.
+57869f9c|9b48ce7c|EMPURRÃO LEVE
+57b27b09|139f1d69|Memória: Bandeiras Hospitalárias
+583fe0be|dde1d744|Avançar a memória até Masyaf?
+58518d70|37b2bf87|Tempo decorrido: %1%
+586a0029|dfa8dd2d|%1% \/ %2% bandeiras coletadas. Colete todas as bandeiras dos Assassinos e volte ao Informante.
+586ac713|bb1c5980|Cidade: Arsuf\n\nNome: Robert de Sablé\n\nTítulo: Líder dos Templários\n\nLocal: Desconhecido
+58c51179|3e70810e|7 de setembro, 9:26
+58dc3d29|9dd4896e|EU SEI O QUE VOCÊS ESTÃO FAZENDO. EU SEI O QUE VOCÊS FIZERAM. EU VI ELE. ELE TINHA UMA BOLA DE METAL. ELA ABRIU. ELES ENLOUQUECERAM. TIROS. FACADAS. FIZERAM PICADINHO UNS DOS OUTROS. SEI QUE FORAM VOCÊS. VI O LOGOTIPO. OUVI O NOME. VOU CONTAR. PRA QUEM QUISER OUVIR. VOCÊS VÃO SER EXPOSTOS. TODOS VÃO SABER A VERDADE. E AÍ VOCÊS VÃO PAGAR. SEUS LOUCOS DESGRAÇADOS. VÃO PAGAR.
+58fee948|44a7f051|Mapa
+59088e85|aa5b3331|#\nOs cidadãos que você salva dos soldados\najudam você em troca.
+592aa40f|243c9b01|"O povo de Damasco despreza o Rei Mercador por gastar o dinheiro deles em festas extravagantes no palácio. Ir a uma dessas comemorações deve me deixar perto o bastante para atacar."
+592d7c5f|a7ae0f44|Continuar sem usar jogos salvos
+596adf6c|c2f481f5|Todos os cidadãos do Distrito Pobre de Damasco foram salvos.
+59707848|4b896799|Atenção -\nNão dá para travar em outro Informante\ndurante uma missão de Informante.
+59b91b88|bcd8fcc1|CIVIS
+59f683a8|922963a9|informações geográficas
+5a30b22d|69ad8513|%1%\% dos Pontos de Observação do Paraíso escalados.\n\nStatus: Memória Incompleta.
+5a3a97c0|3959fba1|ativador DESLIGADO
+5a5e4b19|b971ad3c|%1% \/ %2% cidadãos salvos\nno Distrito Pobre de Jerusalém.
+5a5ec92f|4e975bd9|INVESTIGAÇÃO
+5a635fdb|cb690660|Assassine Robert
+5abe1b37|3c43e214|Memória: Pontos de Observação
+5ae1497b|f7beeaa3|"Malik está vivo. Ele sobreviveu ao ataque sob o Templo de Salomão e voltou a Masyaf com o artefato. Belo consolo. Deveria ter sido eu a me apresentar vitorioso diante do nosso Mestre."
+5b0d5a6a|7dc7cde3|"Vou provar ao meu mestre que sou um verdadeiro assassino. Preciso rastrear quem nos traiu em Masyaf. Um irmão sugeriu que eu procurasse no mercado. Então é por lá que vou começar..."
+5b658977|dc8483a8|Altaïr
+5b6b8db2|cef170ed|MORTE
+5b7efabd|b8f96122|#\nUse o GPS para achar o próximo objetivo.
+5c0b9aa4|5d7013be|Você venceu a corrida.\nTrave no Informante\npara concluir esta memória.
+5c17e30a|ad84b9f0|#\nSegure ³ para movimentos de ação.\nSolte ³ para movimentos discretos.\n\nSEGURE ³ PARA VER O PAINEL MUDAR.
+5c2b005e|59ffa702|Volte a Al Mualim
+5c378d54|1b222b9d|#\nHá 3 jeitos de deixar um cadáver\nsem ser notado: arremessar uma faca,\njogar alguém do telhado e assassinar\nem Baixo Perfil.
+5c52359b|c6f27c13|Atenção -\nPerto demais para começar o interrogatório
+5c99d3c2|116b05cf|interagir
+5ca17ac8|214db109|Direcional Direita
+5caf4938|334c889b|[Menu] Voltar
+5cc9b398|304d7b2a|Segure ¢ enquanto anda para se misturar.\n\nSoldados com a espada na mão já sabem\nda sua presença.\nMISTURE-SE E CHEGUE AO MARCADOR\nSEM CHAMAR A ATENÇÃO DELES.
+5ccd44cf|78ec8f82|O Rei Mercador está preparando\num banquete.
+5cd39f96|ee41bfb0|LEGENDA\nDO MAPA
+5ce9d065|c149fa35|%1% \/ %2% Bandeiras Hospitalárias\ncoletadas em Acre.
+5d108024|5b605fde|CRIAR\nPERFIL
+5d15a4b8|8da84a25|AGUARDANDO\nCOMANDO
+5d34944d|fa3f67b5|Assassine todos os arqueiros sem ser visto\ne volte ao Informante\nsem ficar exposto.
+5d4a4719|3494d43e|%1% \/ %2% arqueiros assassinados. Elimine todos os arqueiros e volte ao Informante.
+5d4badef|e64f135a|Furto
+5d718c9b|57310164|#\nVocê precisa estar anônimo\npara escutar.
+5d7d1559|74568f2c|#\nJogar soldados do telhado, em bancas\nde mercadores ou em andaimes\nmata na hora.
+5d8c0c5c|bdca9145|Talal, o Traficante de Escravos
+5dbe88ab|ec390258|Alto Perfil
+5dec256a|6fb72d92|Não enfrente todos os homens de Robert\nde uma vez.
+5dfa4178|0f2ad8db|Memória: Aquisição
+5e08084c|24599f11|MAPA
+5ead10d3|b26d21ab|Departamento_de_Documentos_de_Segurança
+5f4274d5|9a25643d|Recupere o artefato\nno Templo de Salomão
+5f53258a|903dba06|#\nUse o mapa para achar os objetivos.\nVocê também pode colocar o seu próprio\nmarcador de GPS no mapa.
+5f56b6be|300db38e|"Abu'l Nuqoud, um homem corrupto e riquíssimo, prepara outro banquete para hoje. Em algum momento vai falar aos convidados, com certeza bêbado e atordoado pela própria gula. Esse vai ser o meu momento..."
+5fd26c85|47c4bd57|Lâmina Oculta
+5fec4997|51266b1f|Ocupante das Docas do Norte,\n\nEste é o seu último aviso.\n\nPor ordem do Rei, os Cavaleiros Teutônicos receberam autoridade sobre o porto de Acre e todos os arredores. "TODOS OS ARREDORES!" Você se recusou a entregar as Docas do Norte e negou a entrada dos meus homens repetidas vezes. Tamanha desobediência não será tolerada.\n\nAceite o dinheiro oferecido como compensação e vá embora. Se recusar, não teremos escolha a não ser tomar a sua propriedade e acusá-lo de conspirar contra o Rei. Esse crime é punido com a morte!\n\nNa próxima vez não haverá cartas, só algemas.
+602f9f2e|a1bd9f3e|"Sibrand agora se esconde no porto de Acre, louco de medo. Ele sabe que os assassinos vieram buscá-lo. Acredita que vai estar seguro no navio. Mas tudo o que conseguiu foi garantir que eu saiba exatamente onde encontrá-lo..."
+60cf68df|d209c131|Ponto de Observação Concluído
+60f68f94|59185ce8|%1%\% dos Pontos de Observação do Reino escalados.\n\nStatus: Memória Incompleta.
+60fcf08b|2346fcf7|segurar para travar mira: %1%
+610ced79|3453f7af|%1%\% dos templários eliminados.\n\nStatus: Memória Incompleta.
+6111231f|b5dc94a6|multisampling: %1%
+6123bb77|4e0dd669|"Guilherme de Montferrat queria matar o Rei Ricardo. Eu supunha que fosse pelo filho dele, Conrado, mas parece que me enganei. O desejo dele era que o povo herdasse a terra, livre dos caprichos de tiranos mesquinhos. Um 'novo mundo', como ele chamou. O que significam essas palavras misteriosas? Vou ter que perguntar a Al Mualim..."
+612fa95d|c6412149|Cidade: Damasco\n\nNome: Abu'l Nuqoud\n\nTítulo: Rei Mercador\n\nLocal: Palácio
+614144f1|28ed63e0|"Robert de Sablé, o maior inimigo dos assassinos, está em Jerusalém. Ele tem a última peça do quebra-cabeça e, desta vez, não vou falhar. Vou começar procurando a oeste do refúgio, perto de uma torre de guarda e de um hospital. Também posso procurar a sudoeste do refúgio, na Igreja do Santo Sepulcro."
+6177b33d|8a70771f|Todos os Marcadores
+61824325|f9aa7d04|Todos os Objetivos
+61828361|3cd02e51|Os seguidores leais de Talal vão se sacrificar\npara dar a ele tempo de fugir.
+619ff6b4|232c53d0|esquivar
+620004ac|7c230840|Aperte o botão R3 para centralizar a câmera.
+6209a60a|5a07a7e9|...............................
+620bd7b6|684a4dd2|Processo nº 1394 [Leila Marino]
+62fc9351|75bfb47c|acessar a ajuda do Animus
+6380c771|2c5107cd|Todas as Bandeiras Templárias de Acre foram coletadas.
+643a5723|aff2e84d|"Sibrand planeja um bloqueio naval para impedir que o Rei Ricardo, o seu próprio rei, receba reforços na guerra contra os sarracenos. O que levaria Sibrand a tamanha traição?"
+65014999|0df07fba|FURTO
+651102d3|f6c64a95|Mover para Trás
+65222a56|4a015ed2|#\nSiga o orador até um lugar isolado\ne bata nele até que ele fale.
+653fcafb|bbf42b6e|Alguns guardas do telhado da fortaleza faltaram à patrulha.
+65449d90|f833ae10|TRAVAR NO ALVO
+65763745|9d7d93cd|Mover para a Esquerda
+6673f8a6|c438d956|Segure ³ e aperte £ para AGARRAR.\nMova ƒ para escolher a direção.\n\nJOGUE ALGUÉM NUMA BANCA PARA\nDESTRUÍ-LA.
+66797288|a8fa3a40|Cidadão Salvo
+667abdef|45e381a2|%1% \/ %2% Pontos de Observação\nescalados no Distrito Rico de Jerusalém.
+67666369|d10e00e0|Mova ƒ em BAIXO PERFIL\naté o banco para se sentar.
+680fec13|5845fc88|"As palavras do Mestre ferem mais que qualquer lâmina. Ele diz que falhei com eles. Que as vidas perdidas se perderam por minha causa. Tirou o meu posto e as minhas armas. Me humilhou diante dos meus irmãos... Ele está errado. Eu não sou um traidor."
+68232d6d|2599c277|Todas as bandeiras foram coletadas.\nVolte ao Informante\npara concluir esta memória.
+68498261|635ab030|>Tutoriais
+69313358|a28f6f66|Substituir o jogo salvo
+69612d58|efd8f06d|Todos os cidadãos do Distrito Médio de Jerusalém foram salvos.
+697e5659|2b6bfe64|%1% \/ %2% Bandeiras do Rei Ricardo\ncoletadas no Reino.
+69a12a16|6e57785e|A paz esteja com você, Hisham:\n\nFiz o possível para fechar os livros de contas, mas os números mostram algo estranho: pagamentos ao regente de Jerusalém e a Guilherme de Montferrat, em Acre.\n\nPensei que pudesse ter ligação com o resgate exigido pelos cruzados pelos nossos irmãos cativos, mas, pela forma como aquilo terminou (a paz esteja com aquelas pobres almas), parece improvável. E também não explica as entregas a Jerusalém. Mas, se o dinheiro não era para o resgate, para que era?\n \nVocê também precisa saber que ultimamente tem havido festas extravagantes, todas no palácio do Rei Mercador. É um absurdo! Os cidadãos de Damasco passam fome para ajudar o esforço de guerra de Salah Al'din, e o dinheiro deles é gasto em banquetes! Eles desprezam profundamente o Rei Mercador, e não têm poder para detê-lo. É por isso que escrevo a você agora.\n\nPor favor, não diga nada ao Rei Mercador por enquanto. Se ele desconfiar, vai tentar esconder o que fez de errado. Entrarei em contato quando souber mais.\n\nCom paz,\nMarzuq
+69a2d110|c01851a3|Agência_de_Notícias_Abstergo
+69aca2c5|727c1944|Segure ²\npara travar a mira no alvo.
+6a3f64a0|a2ccf0b4|Aperte ¼ parado\npara ver em primeira pessoa.
+6a73bf06|c6946f66|#\nEsconda-se até ficar Anônimo para poder\nentrar no Refúgio dos Assassinos.
+6af5be6f|45a6ed70|Memória: Conhecimento
+6badb204|f395d996|#\nO alvo chegou à Torre de Guarda.
+6bc237ec|25f5d9be|8 de setembro, 15:37
+6c0999b2|b9bef802|#\nFique Anônimo para ressincronizar,\nou a memória será recarregada.
+6c323989|aa1d3f7c|Interrogatório
+6c6bd8b6|8a140ad3|OPÇÕES\nGRÁFICOS
+6c8f4396|c7e0694f|Botão para a Direita
+6d2c4af4|34217f77|%1%\% dos Pontos de Observação do Distrito Rico de Damasco escalados.\n\nStatus: Memória Incompleta.
+6d463ff6|4497d1ce|CÂMERA
+6d4a7961|8c7b3063|ajustes gráficos
+6d87ca39|48d33340|São aqueles idiotas da divisão de comprimidos. Vamos soltar uma nota à imprensa sobre o satélite, dizendo que o lançamento foi adiado para o dia 21 para melhorarmos a "área de cobertura". Algo sobre menos ligações caindo. Para o "bem dos nossos consumidores", claro. Só vamos garantir que você consiga o que precisa a tempo da nova janela de lançamento.\n\n---------------------------------------------------------\n\nHora: 6 set - 15:21\nDe: Jane Birkam\nPara: Warren Vidic\nAssunto: Tudo bem?\n\nUau. Tem visto o noticiário? As ações vão cair com isso, com certeza.\n\nQuer almoçar hoje?\n\n---------------------------------------------------------\n\nHora: 6 set - 15:18\nDe: Henry Liman\nPara: Warren Vidic\nAssunto: Re: Informação Confidencial\n\nAcho que desta vez a merda foi mesmo para o ventilador. Alguém conseguiu vazar um monte de documentos dos "Estudos de Aprimoramento do Flúor", e agora a divisão farmacêutica está sendo investigada pelos federais. Fecharam o lugar inteiro. Você viu o que tinha naqueles relatórios? Que diabos eles estavam pensando? Praticamente envenenaram uma cidade inteira.\n\n---------------------------------------------------------\n\nHora: 3 set - 9:13\nDe: Administração\nPara: Abstergo-Todos\nAssunto: Informação Confidencial\n\nLembramos a todos que os funcionários das Indústrias Abstergo estão proibidos de comentar políticas, procedimentos e projetos da empresa. Por causa do litígio em andamento, relembramos a seção 2.15 do seu contrato de trabalho:\n\n"Você reconhece e concorda que a ABSTERGO desenvolveu essas Informações Confidenciais com investimento significativo de tempo, esforço e recursos, e que elas dão à ABSTERGO uma vantagem competitiva significativa no seu negócio. Você reconhece e concorda que a violação deste Contrato por Você causará dano irreparável à ABSTERGO, cuja extensão seria difícil de determinar, e que, em qualquer caso, uma indenização em dinheiro será insuficiente como reparação. Sendo assim, Você concorda que, em caso de violação deste Contrato por Você, a ABSTERGO terá direito a medida cautelar ou outra medida que o tribunal considere adequada, além de quaisquer outros recursos disponíveis."\n\nEm caso de dúvida, procure o seu gerente de recursos humanos.\n\nAgradecemos desde já a sua colaboração.
+6da6edb5|583e90a0|ESCAPAR DO AGARRÃO
+6dab077d|f614ba6a|10281943\n\n-------------------------------------------\n\nHora: 7 set - 9:23\nDe: Warren Vidic\nPara: Lucy Stillman\nAssunto: Re: porta da sala de reunião\n\nnão qual é\n\n-------------------------------------------\n\nHora: 7 set - 9:20\nDe: Lucy Stillman\nPara: Warren Vidic\nAssunto: Re: porta da sala de reunião\n\nOi, Warren:\n\nO código foi trocado ontem à noite (eles trocam uma vez por semana). Você tem o código novo?\n\n-------------------------------------------\n\nHora: 7 set - 9:13\nDe: Warren Vidic\nPara: Lucy Stillman\nAssunto: porta da sala de reunião\n\nnão funciona. o acesso remoto caiu ou coisa assim. dá uma olhada e vê o que houve. não tenho tempo pra essa porcaria.
+6db0599a|8c46a396|parar mistura
+6dce6427|06977a8c|LUTA A CAVALO
+6dd65c11|6bb87e6f|Aperte ¤ para atacar.
+6ddeffc3|6904de33|R2
+6e85650f|570d26ea|%1% \/ %2% arqueiros assassinados.\nElimine todos os arqueiros\ne volte ao Informante.
+6e9a38c7|7af1c91f|Objetivos Opcionais
+6ebd9c24|3f4b98d2|Assassine o alvo.
+6fa61d28|967bcc7d|INDICADOR DE TESTEMUNHAS
+703f704a|03ecfa6e|#\nSeu alvo se refugiou numa torre de guarda.\nAcabe com ele depressa.
+705a54ad|87aaed78|Memória de Furto Concluída
+706f60a4|33eb609f|%1% \/ %2% cidadãos salvos\nno Paraíso.
+707e81c1|7ce33fc0|ótimo. deixa na minha mesa. se preocupa menos com as minhas coisas e mais em fazer o animus funcionar. valeu.\n\n---------------------------------------------------------\n\nHora: 2 set - 22:46\nDe: Lucy Stillman\nPara: Warren Vidic\nAssunto: Sua caneta.\n\nWarren:\n\nAchei a sua caneta com a CHAVE DE ACESSO de novo hoje, perto do estacionamento. Você precisa começar a guardar ela DENTRO do bolso, em vez de DEIXAR PENDURADA no jaleco. Tente cuidar melhor das suas coisas, Warren. Imagine se a Segurança tivesse achado. Teriam parado tudo por pelo menos um dia para reprogramar todos os códigos de acesso dos computadores.\n\n- Lucy
+70a4ea92|efd21efa|Quer mesmo sair?\nO que não foi salvo será perdido.
+70b2e1c4|27a5cdaf|configurações da câmera
+70e2beaa|11a88888|Iniciando Impressão de Memória...
+710003fc|6b221210|Sincronizando Memória de Nível 3\nNova Arma Obtida -\nFacas de Arremesso\nNova Habilidade Obtida -\nTranco (Segure ³ e £)\nVocê pode praticar no pátio.
+7122fc6b|b4f4a47c|empurrão leve
+71ba799d|0a66686f|#\nAperte ¼ para ver o que acontece ao seu\nredor.
+71bf5b8e|0254cc46|#\nAperte ½ para escolher as Facas de Arremesso.\nAperte ² para travar a mira no alvo\ne aperte ¤ para arremessar.
+7203a00e|05884d4e|Majd Addin vai fazer uma\nexecução hoje.
+7216e88e|9ab0715b|Aposentos de Al Mualim
+7304ce3c|b3a43630|Sim
+7332917b|9d95de1f|Escolta concluída.\nTrave no Informante\npara concluir esta memória.
+733e8c34|4430fed8|#\nVocê precisa estar anônimo\npara travar no Informante.
+7343d461|bd358b58|Abu'l Nuqoud - Damasco
+7353f7c6|06257726|Câmera de Ação
+73670d12|55e077b7|#\nÁrea examinada: os objetivos e esconderijos\ndesta área agora aparecem\nno mapa e no GPS.
+736866d4|c7a9ca30|SUCESSO
+738225e8|75288856|O dispositivo de armazenamento atual foi removido.
+738e48d4|30b075a2|Todos os cidadãos do Distrito Pobre de Jerusalém foram salvos.
+73914b31|05908634|Segure ³\npara BLOQUEAR ataques.
+7407de59|4423895e|Nancy Nilop
+74086a5b|e19994f7|Furto reiniciado
+7433ec1b|664aa560|%1%\% dos cidadãos do Distrito Médio de Damasco salvos.\n\nStatus: Memória Incompleta.
+7510f6c0|9cb5f3e5|Distrito Pobre
+755b3a25|dc357eff|AUTENTICANDO
+757f22a1|bc28023b|SUMIU
+75b484f7|fcc8b512|Desafio do Informante: Matar Arqueiros sem Ser Visto
+75c06177|6c166aba|montar
+766dc7e5|a4c671ad|Sincronizando Memória de Nível 7\nNova Habilidade Obtida -\nQuebra de Defesa\nVocê pode praticar no pátio.
+7677f7d0|076d3978|SALTO DE FÉ
+767f9b3e|3114eb4b|sistema GPS: %1%
+76a4525a|4c8f7847|LEMBRETE 2
+76bce9d2|273e9771|"As vigas acima do pátio central do souk podem ser uma boa entrada... Se eu achar um jeito de chegar até elas."
+76d29f97|77dc16bf|#\nDepois de contra-atacar um Ataque Forte:\nAperte ¤ para um golpe extra\nAperte ¢ para quebrar as pernas dele\nAperte £ para jogá-lo no chão e assassinar
+76d675c4|518edd71|Segure ³ e aperte £ para AGARRAR.\nMova ƒ para escolher a direção.\n\nJOGUE O HOMEM EM CIMA DO MARCADOR.
+76d7bd84|aaeb5763|#\nOs Informantes mostram a posição dos Pontos de\nObservação, bandeiras e templários nas cidades.
+771c6f01|597863bf|O botão de Alto Perfil precisa ficar pressionado o tempo todo para manter o Alto Perfil ativo.
+77250a78|50bb10d6|Senhor Rikkin:\n\nEspero que o senhor possa me ajudar a entender por que, mesmo cinco anos depois, ninguém quer me dizer o que aconteceu com a minha amiga. Se a preocupação é o vazamento de informações delicadas ao me contar isso... acho que o meu histórico na empresa fala por si.\n\nObrigada pela ajuda neste assunto.\n\nCordialmente,\n\nLucy Stillman
+77955c2c|8f3d4631|Re: Processo nº 1394 [Leila Marino]
+77cb1817|7e1150ba|Salvando conteúdo. Não desligue o console.
+77d4fb99|11cef2d3|MORTE EM COMBO
+78542597|60e5a9ad|nível de detalhe: %1% \/ %2%
+787e40e6|e435d85d|DE:
+78ed8c84|3d5d8fd0|Furte a pista.
+79098b80|eed149af|#\nSTATUS SOCIAL: Anônimo (Branco).\nVocê é uma lâmina na multidão.
+7918da13|82ca3bea|Todas as Bandeiras dos Assassinos de Masyaf foram coletadas.
+79305500|4275ea23|#\nAperte QUALQUER BOTÃO ao ver uma falha.
+7931cfe2|537fb3d8|[Menu] Aceitar
+7946c582|eedc6698|#\nVocê precisa estar anônimo\npara furtar.
+7965539a|d6c82369|#\nArma Perdida: Espada\n\nArma Perdida: Lâmina Oculta
+7973acea|a947f4d2|Mapa obtido: mostra a posição\ndos guardas de Sibrand.
+799a09a8|73924816|%1% \/ %2% Pontos de Observação\nescalados no Distrito Médio de Damasco.
+7a083318|9ce7c8bd|Progresso salvo.
+7a2f1336|5900e806|Repetir o tutorial?
+7a4719d4|e8405e31|Objetivos
+7a7664d9|baa7a2b0|ESQUIVA
+7a7a2a1c|1249569d|É preciso apertar o Ativador de Movimento da Câmera para mover a câmera rápido. Sem ele, ela sempre se move devagar.
+7a95c21d|19b5978a|%1% \/ %2% cidadãos salvos\nno Distrito Rico de Jerusalém.
+7ad2fd8f|dc44c90e|EXPOSTO, DICA 1
+7ae21aa0|15e1c948|L3
+7afe9648|d0bbe20b|ATAQUE EM COMBO
+7b000d81|36d394a9|#\nVolte ao Refúgio como Anônimo\npara concluir a missão.
+7b22db3f|f9ea6097|PONTOS DE OBSERVAÇÃO
+7b70fb02|071140e9|Escolher outro dispositivo
+7b7d4f62|9a77e453|Lâmina Curta, Facas de Arremesso
+7b88a2f2|09f3b158|Bloco de Memória 5
+7ba03cc8|9bc616d5|"O Rei Mercador, Abu'l Nuqoud, é o homem mais rico de Damasco. Por isso, com certeza está muito bem protegido. Vou procurar pela cidade formas de facilitar a minha aproximação. Vou buscar perto da Mesquita dos Omíadas e do Souk Sarouja, a oeste do refúgio. Também dizem que há informações na Cidadela de Salah Al'din, a noroeste do refúgio."
+7bd5cfd6|5e8b34d7|De: remédios mais rápidos e baratos\nPara: Lucy Stillman\nAssunto: Problemas LÁ EMBAIXO?\n\nnunca Entendeu por que todoS riem de Ti? vou te contAr. digaMos que ela prOvavelmente eStá conseguindo Coisa maior e melHor com alguém quE não é você. como você vai GAnhar dessa? pode ficar traNquilo, existem uns jeitos Dos bOns. clique no link pra ver!\n---------------------------------------------------------\n\nHora: 6 set - 8:18\nDe: Lucy Stillman\nPara:\nAssunto:\n\nPODEM MANDAR RESGATE?\n---------------------------------------------------------\n\nHora: 6 set - 8:16\nDe:\nPara: Lucy Stillman\nAssunto:\n\nBOM. MANTENHA ASSIM POR ENQUANTO.\n\n---------------------------------------------------------\n\nHora: 6 set - 8:03\nDe: Lucy Stillman\nPara:\nAssunto:\n\nNÃO.\n\n---------------------------------------------------------\n\nHora: 6 set - 7:56\nDe:\nPara: Lucy Stillman\nAssunto:\n\nELE SABE DE NÓS?\n\n---------------------------------------------------------\n\nHora: 6 set - 7:47\nDe: Lucy Stillman\nPara:\nAssunto:\n\nESTÃO USANDO ELE PARA LOCALIZAR OUTRO ARTEFATO. TENHO ATRASADO TUDO, MAS AGORA ESTÃO PERTO.\n\n---------------------------------------------------------\n\nHora: 6 set - 7:34\nDe:\nPara: Lucy Stillman\nAssunto:\n\nE O DESMOND?\n\n---------------------------------------------------------\n\nHora: 6 set - 7:20\nDe: Lucy Stillman\nPara:\nAssunto:\n\nAS NOSSAS MENTES.\n\n---------------------------------------------------------\n\nHora: 6 set - 7:18\nDe:\nPara: Lucy Stillman\nAssunto:\n\nCOMO ASSIM, TUDO?\n\n---------------------------------------------------------\n\nHora: 6 set - 7:15\nDe: Lucy Stillman\nPara:\nAssunto:\n\nTRANSMISSOR DE ÓRBITA BAIXA PARA O ARTEFATO. EXTENSÃO DOS EXPERIMENTOS DE RESPOSTA CONDICIONADA DE CINCO ANOS ATRÁS. SE DER CERTO, ELES CONTROLAM TUDO.\n\n---------------------------------------------------------\n\nHora: 6 set - 7:12\nDe: \nPara: Lucy Stillman\nAssunto:\n\nQUAL O OBJETIVO DO LANÇAMENTO?\n\n---------------------------------------------------------\n\nHora: 6 set - 6:58\nDe: Lucy Stillman\nPara: \nAssunto:\n\nPELO MENOS VINTE MORTOS NO ACIDENTE. SUPONHO QUE SEJA O LOCAL DO LANÇAMENTO. SE NÃO FOR, COM CERTEZA É O DA MONTAGEM. DEVERIAM TENTAR SE INFILTRAR.\n\n---------------------------------------------------------\n\nHora: 6 set - 6:48\nDe: \nPara: Lucy Stillman\nAssunto: ??\n\nPRECISAMOS DE DADOS SOBRE O OCORRIDO NO DIA
+7c4f74a7|b4af3642|Memória: Bandeiras Templárias
+7c9f5f31|ae8f1d48|Mapa obtido: mostra a posição\nda praça da execução.
+7ce566eb|0df3b7a4|Bloco de Memória 1
+7cf33964|9bc86a27|Chegue ao ponto alto.
+7d0831ee|0f331e5c|Todos os cidadãos do Distrito Rico de Jerusalém foram salvos.
+7d444ec0|f646f417|Memória Desbloqueada
+7dd41155|a85c1e81|VISÃO DE ÁGUIA
+7e089783|0a9c79f2|#\nHabilidade Perdida: Quebra de Defesa\n\nHabilidade Perdida: Mestria com Lâmina Curta (Dano)\n\nHabilidade Perdida: Mestria com Espada (Dano)
+7e522f64|826374e6|OBSOLETO
+7e773c9e|916a21e1|Atenção -\nVocê está longe demais para falar com a vítima.\nChegue mais perto.
+7e7e6fdf|323ef1b3|Uma estrutura esquecida pode servir de entrada.
+7ed0411a|5d7ea558|"Fiz o melhor que pude, mas muitos dos meus irmãos perderam a vida hoje. Ainda assim, sem mim, teriam caído muitos mais."
+7ed8b1a1|cf4e268e|REGISTRO\nDE MEMÓRIA
+7ee31fe4|7447c5a2|Aperte ²\npara travar a mira no alvo.
+7ef51435|56ecfcb2|"Robert e os seus homens andam pelas ruas de Jerusalém bem-vestidos, levando presentes caros. Planejam ir a um funeral. Se o enterro fosse de qualquer um que não o monstro Majd Addin, eu talvez pensasse duas vezes. Mas, sendo assim, parece uma hora muito adequada para tirar a vida do templário."
+7f086035|33f9d9d7|Todas as Bandeiras Teutônicas de Acre foram coletadas.
+7f1b36a3|486b2f89|Segure ²\npara entrar e sair do modo de luta.
+7f31bb56|2db0472d|Temporada de Furacões Acaba... Mas Não Como Você Imagina:\nPadrões climáticos cada vez mais instáveis levaram a Associação Meteorológica Global a abolir o termo "Temporada de Furacões". Antes restritos aos meses de junho a novembro, os furacões aumentaram em duração, frequência, força e alcance, a ponto de a maioria das cidades costeiras viver hoje com medo constante dessas tempestades devastadoras.\n\nAdiado o Lançamento do Satélite Eye-Abstergo:\nAlegando ajustes de última hora no seu novo satélite de telecomunicações Tudo-em-Um, a Eye-Abstergo adiou o lançamento do seu primeiro satélite para 21 de dezembro. A empresa afirma que a sua tecnologia patenteada vai permitir uma transmissão de dados mais rápida e confiável que a dos satélites da geração anterior, que sofriam com atrasos e interferência.
+7f358249|9e62f424|Aperte ¼ no Ponto de Observação\npara sincronizar e revelar parte do mapa.
+7f6ceab6|80d89db9|%1%\% dos Pontos de Observação do Distrito Rico de Acre escalados.\n\nStatus: Memória Incompleta.
+7f8547fd|98d5669f|#\nVocê precisa estar anônimo\npara falar com o cidadão salvo.
+7fceb573|4f4b2d1a|Fuja e volte ao\nlíder do refúgio
+80011525|4279d448|COMPORTAMENTO SOCIAL, DICA 4
+80697f49|2e2a2248|LÂMINA NA MULTIDÃO, DICA 2
+80b9a6a3|2e6a381f|%1% \/ %2% bandeiras teutônicas encontradas em Acre
+80c5c41f|482d929e|Memória: Fracasso
+811131a5|6a1077bf|"Este mapa mostra a posição dos arqueiros de Guilherme. Sem eles, devo ter o caminho livre pelos telhados."
+813f3be4|d1939f3f|Garnier se isola atrás dos muros\nda sua fortaleza.
+818baa80|eea6b3b3|Proteja o Informante quando ele for atacado.\nOs guardas vão se voltar contra quem os ataca, e não contra o Informante.
+81a0d70a|1ba23a42|Analógico Dir. para a Esquerda
+81aa0a1d|e86ab6bc|CRÉDITOS\nDO ANIMUS
+81d7a63c|3440d439|#\nPara fugir de uma luta, aperte ² e solte a mira.\nSegure ³ e ¢ e mova ƒ\npara DISPARAR para longe.
+81f10b30|dc387c31|FUGIR
+82375039|86ed7eb4|Câmera para a Esquerda
+824c7abd|4ce3dbfa|Cidade: Jerusalém\n\nNome: Talal\n\nTítulo: Traficante de Escravos\n\nLocal: Armazém da Barbacã Norte
+8252063d|f646f417|Memória Desbloqueada
+8256d02e|8efc5c89|Segure ²\npara travar a mira, de longe, em quem vai furtar.
+825b93a1|fbd72ede|É possível chegar às vigas que\ncruzam o pátio central.
+82b3c3c1|010ca971|Todos os Pontos de Observação do\nDistrito Rico de Jerusalém foram escalados.
+82c0f07c|0208cc5c|Câmera para Cima
+82e8e1f1|75b5111b|Mapa do Reino atualizado...
+82eb7649|488f71fb|LEMBRETE 6
+83429d51|52665e55|DISPARAR
+838766a5|55af5a09|FORA DE VISTA
+83a233da|3ee839d9|Guardião Concluído
+83f7344a|66131d46|"Sibrand está paranoico. O medo dos assassinos o fez se esconder bem no fundo do porto. Chegar até ele pode ser simples, achá-lo talvez não."
+8438988a|1ee6385a|>Créditos do Animus
+844d8947|fb8cfa1b|>Sangue
+845c5e62|272078bd|Erro -\nSetor de Memória Indisponível
+84843fde|752d18c7|Segure ³ e ¢ e mova ƒ\npara a beirada para dar um Salto de Fé.\nOs pombos mostram onde pular.
+84a52bd5|3ca7e3b9|Máx
+84fe28a6|57c03985|"Majd Addin parece ter objetivos próprios, diferentes dos do seu líder, Salah Al'din. Ele executa inocentes e os chama de inimigos da cidade. Não parece haver lógica na loucura dele, e agora o medo domina Jerusalém. Ninguém sabe quando pode ser arrastado até a lâmina dele. Será que ele só está embriagado de poder, ou há um propósito maior que ainda não descobri?"
+857ccb46|3c0f7871|Defenda Masyaf dos templários.
+85b3ffff|39c4ef4a|"Tamir convocou uma reunião com os mercadores no seu souk. O que quer que ele tenha planejado para eles, deve ser importante."
+8615eda6|12fa26a3|??
+86720412|354bc28a|Talal - Jerusalém
+867a5bd2|ed59daae|Mova ƒ para guiar o cavalo.\nOs soldados ignoram você se apertar ¢\npara ANDAR ao passar por eles.
+867c8256|fcec6fea|Carta obtida: diz que Jubair\ndeve estar num jardim.
+86935bdb|09be1e52|para Jerusalém
+86ee28c0|ddb2ad9e|Altaïr
+86f1aeab|559e620a|"Preciso voltar a Al Mualim e contar a ele o que deu errado sob o Templo de Salomão."
+870743e8|2c8f3718|#\nMova ƒ para andar nas vigas.\nFica mais fácil em BAIXO PERFIL.
+876c0714|6540a942|Nenhum perfil de jogador foi escolhido. Você não vai poder salvar o progresso sem escolher um perfil.
+87836619|9e2b1232|painel de controles: %1%
+879b7d7f|a19a8c3f|agarrar
+87e40939|7f3cfc68|Salvar Cidadão
+87e6831e|a96cd167|Re: Leila...
+882649a9|2d8d1569|%1% \/ %2% Pontos de Observação\nescalados no Distrito Pobre de Acre.
+88325339|986c4918|O furto falhou.\nPara tentar de novo, saia da área\nou ache um esconderijo para sumir.
+88712e3c|e1756672|"A carta de Garnier é bem estranha. Ele fala de um traficante de armas em Damasco, provavelmente Tamir, e de um segundo homem em Jerusalém. Que segredo une esses homens? Homens que deveriam se odiar..."
+88875b8d|7d7be3ac|FALHAS
+88ba4215|e37627ac|ITENS EXCLUÍDOS - %1%
+88cf19b9|c40bf6cc|X
+88df8c58|bc5debdd|"Foi um homem chamado Masun quem abriu o portão. Mas ele não agiu sozinho. O cesteiro entregou a ele uma carta pouco antes do ataque à aldeia. Talvez ele saiba mais sobre o cúmplice de Masun. Preciso encontrar esse cesteiro."
+8979d074|0412c117|Assassinato Concluído -
+899a7a41|eef9105f|Cidade: Masyaf\n\nNome: Al Mualim\n\nTítulo: Líder dos Assassinos\n\nLocal: Paraíso
+89aaa9b5|d7f58033|Presidente do México Promete Reforçar a Fronteira:\nPreocupado com o número recorde de imigrantes ilegais entrando no país, o presidente do México prometeu hoje reforçar a segurança na fronteira. O número de soldados no local deve triplicar. Opositores temem o aumento da violência entre refugiados americanos e tropas mexicanas. Os confrontos entre os dois grupos deixaram 300 mortos e quase 1000 feridos nos últimos seis meses.
+89b75a01|35ace6b9|ÍCONE DE STATUS SOCIAL
+89e6262e|3cf592ae|ESCOLHER\nPERFIL
+8a126e46|0ba58e2e|Robert vai a um funeral.
+8a3e2032|81d3803d|TREINO DE LUTA
+8a406f7b|274af7f1|Cair na água causa\ndessincronização total.
+8a71f929|11a88888|Iniciando Impressão de Memória...
+8a78519c|b4964a86|"Talal mantém os escravos num armazém e depois os envia para Acre. Atacar enquanto ele trabalha lá dentro vai evitar que me descubram."
+8b1bf105|c4ff72f7|Dessincronizado - O alvo escapou\nRecarregando memória...
+8b4b9a01|52665e55|DISPARAR
+8b62a2d9|0b198115|Jerusalém
+8b768a2a|d3953e7b|LUTA, DICA 4
+8bb186d2|6ca80e35|#\nVocê precisa estar anônimo\npara interrogar.
+8be96bae|3293a94f|Falha ao atualizar a memória\nPara reiniciar, suma se estiver\nexposto ou espere alguns segundos.
+8beb48db|72c04cb1|Al Mualim
+8c73a881|b8c03245|Fale com Al Mualim
+8cdbeeab|96bd357d|Analógico Esq. para Cima
+8cfd6e1f|626946ad|%1% \/ %2% cidadãos salvos\nno Distrito Rico de Damasco.
+8d05c255|f9668cd2|Memória Incompleta
+8d2577a8|1ba85c38|MISTURAR-SE
+8d60979d|3de22858|Escute a conversa.
+8db269a1|5e318c76|Desafio do Informante
+8e0a9a6a|e7e24865|"Jubair é conhecido por usar vestes douradas e luxuosas e por levar uma bolsa grande. Dos outros eruditos que vi em Damasco, poucos são assim, então as roupas de Jubair o destacam bastante."
+8e3c63da|ab6ade15|Cidade: Jerusalém\n\nNome: Majd Addin\n\nTítulo: Regente\n\nLocal: Borda Oeste do Templo de Salomão
+8e784103|a62dcfc6|%1%\% dos Pontos de Observação do Distrito Médio de Acre escalados.\n\nStatus: Memória Incompleta.
+8e9dd99c|e044cf5a|EXPOSTO, DICA 5
+8f3eb911|83b46b54|"Achei um mapa com a posição dos guardas da execução de hoje. Isso vai facilitar muito as coisas."
+8f8cfaf3|0909eb96|Aperte ²\npara praticar as suas técnicas de luta.
+8fcf6a38|857bb244|Unidade de Memória
+906c6497|185f9bd3|#\n¯ = Lâmina Oculta\n± = Punhos\n½ = Facas de Arremesso\n¾ = Espada\nEscolha a espada.
+90d263f3|e1142ede|Carta obtida: o Rei Mercador\nvai dar uma festa\nno palácio.
+90ed7ec8|45484a1b|Aperte ¤ parado\nao lado do soldado para matá-lo.
+9192c7d5|36f5a5fd|%1% \/ %2% bandeiras coletadas.\nColete todas as bandeiras dos Assassinos\ne volte ao Informante.
+91ad1677|1cfb4ffd|ATACAR
+91c1c611|f86ade3f|Já existe um jogo salvo.\nQuer substituí-lo?
+91d5eae2|2b7b8ecf|Sincronizando Memória\nNova Habilidade Obtida -\nMestria com Espada (Dano)\nNova Arma Obtida -\nFacas de Arremesso Extras
+91e63498|5543bf7c|%1% \/ %2% Investigações Concluídas.\nFaltam %3% Investigações para\nacessar a Memória de Assassinato.\nSuba em pontos de observação para achá-las.
+91ec5d99|c31a637b|"Garnier de Naplouse se isola dentro dos muros da fortaleza hospitalária, perdido no próprio trabalho. Sei quando e onde atacar."
+9272be91|ae2b45ce|ASSASSINATO FURTIVO
+927fe6b3|c275fdc9|inverter eixo X: %1%
+929a4231|c350d00e|Criar Novo Perfil
+92cb4383|de915abf|Informante
+92da3fc6|fc230026|#\nA Barra de Sincronização mede a sua\nsincronia com o seu ancestral.
+92eb07c7|0ff3baca|Bloco de Memória 3
+93306409|6007f561|Câmera para a Direita
+934a3751|3306c646|Todos os cidadãos do Distrito Médio de Acre foram salvos.
+937301eb|e91f9289|barra de sincronização: %1%
+9414e296|6cfbb9c3|"Os homens de Robert estão bem preparados para a batalha. Enfrentar todos de uma vez seria imprudente. Se eu perder o controle da situação, é melhor fugir um pouco e voltar depois para eliminá-los um por um."
+946face4|856cdb36|SUMINDO
+94de17b9|8b67f168|Alvo
+94ec7b8c|17e1cc6e|L1
+9518ad54|dba70f16|6 de setembro, 12:30
+95355595|93bb21a4|OPÇÕES\nDO ANIMUS
+953a268b|c2c0c59e|Trave a mira no alvo\npara começar o interrogatório
+954c0dc6|2477cbb1|Jubair Al Hakim - Damasco
+9565f912|a5cf122a|"Talal tem muitos seguidores leais, todos dispostos a dar a vida por ele. Se perceberem que o mestre está em perigo, vão intervir e dar a Talal tempo para fugir."
+95840e3e|fc94d966|>Continuar Sessão
+9586c3de|0bf3b47e|Bloco de Memória 7
+95dd53db|33217681|"Parece que as docas do norte estão sem cavaleiros de Sibrand. Devo ter um pouco menos de trabalho para passar por lá."
+95f6f00a|4827e12c|Informação Confidencial
+966aa92e|6cc46427|"Os homens que me mandam matar são perversos. Eles lucram com a guerra. Por isso me enviam para detê-los e garantir que a paz volte. Mas então por que as palavras do Rei Mercador me atingem tão fundo? É errado ver um pouco de verdade nelas? Devo voltar a Al Mualim, para que ele me ajude a entender tudo isso e acabe com estas sementes de dúvida."
+9685eb59|0bee5743|Análise
+969d6fa0|79430747|recarregar a memória
+96d45470|c61c131f|chutar
+971d28ef|53212e1c|6 de setembro, 17:13
+97492245|c0c5e08e|%1%\% dos cidadãos do Distrito Médio de Acre salvos.\n\nStatus: Memória Incompleta.
+976b32b6|489019f3|#\nHabilidade Perdida: Tranco\n\nHabilidade Perdida: Agarrar Beirada\n\nHabilidade Perdida: Escapar do Agarrão
+97c4fc2c|78d737dc|%1% \/ %2% Pontos de Observação\nalcançados no Reino.
+97d8475c|862d9298|Lucy Stillman
+981a2463|c6cc462e|%1% \/ %2% bandeiras templárias encontradas em Acre
+9862ea58|d9130248|SALVAR CIDADÃO
+9863a6c9|754a97a2|Sincronizando Memória de Nível 5\nNova Habilidade Obtida -\nRecuperar Equilíbrio e Esquiva\nNova Habilidade Obtida -\nMestria com Espada (Dano)\nVocê pode praticar no pátio.
+986889f3|6699f251|%1%\% dos cidadãos do Distrito Rico de Acre salvos.\n\nStatus: Memória Incompleta.
+98d9dca8|645f0be7|#\nUse os Eruditos para passar pelos postos de guarda.
+98dcfebb|bfea94ba|#\nAperte ½ para escolher as Facas de Arremesso.
+98f64aed|6f284976|ESCUTA
+990a4a92|7f0500d5|R1
+99446039|fd21560c|"Há uma fonte no meio do palácio do Rei Mercador que eu poderia escalar, se for preciso."
+9a5cdcb2|b883067a|#\nSTATUS SOCIAL: Exposto (Vermelho).\nOs soldados estão atrás de você.\n\nSAIA DA LINHA DE VISÃO DELES\nSUBINDO A ESCADA.
+9a6a26a9|42116aaf|tranco
+9a878ea8|a38a2f97|OLHE AO REDOR
+9a888b6c|54bac2f7|%1%\% das Cruzes de Jerusalém coletadas em Jerusalém.\n\nStatus: Memória Incompleta.
+9ad9e4b4|345ce648|Mestre:\n\nO progresso é lento. Devemos nos esforçar para recuperar o que nos foi tirado, ou temo que sejamos descobertos antes de podermos agir. O meu trabalho com substitutos é promissor, pois certas plantas da região podem induzir um estado parecido. Aviso, porém: os efeitos são apenas temporários, e os pacientes tendem a criar resistência, exigindo doses maiores.\n\nInfelizmente, eles só aguentam até certo ponto antes que a exaustão os leve. Já perdi muitos assim, e isso me parte o coração.\n\nO seu homem em Jerusalém merece elogios pela dedicação. Continuo bem abastecido, e já não sou forçado a usar gente daqui, o que ajuda a afastar suspeitas. A nossa perda em Damasco me preocupa, embora eu tenha armas e armaduras para continuar por mais algum tempo. Mas ele precisa ser substituído ainda este mês, ou os nossos soldados terão de empunhar facas de mesa. O que me leva à minha próxima preocupação...\n\nO que pretende fazer com o nosso inimigo? Temo que as perdas que sofremos sejam só o começo. Sinto-me seguro o bastante dentro dos muros do hospital, mas seria melhor cuidarmos desse problema antes que ele cresça. Os meus homens estão à sua disposição, se for preciso. Basta me dizer o que deseja.\n\nSeu irmão na paz,\n\n-G.
+9b1a3fac|e6077d5a|Volte a Masyaf e fale com\nAl Mualim
+9b58f5e9|3372583a|Todas as Bandeiras Hospitalárias de Acre foram coletadas.
+9b9e98f4|89ad2b2d|Interrogatório reiniciado
+9ba381ef|dc0c1c94|Triângulo
+9c23f5df|985b770c|#\nTutorial Bem-Sucedido
+9c2b8a21|72c04cb1|Al Mualim
+9c62faaa|a249c104|Misture-se a alguns eruditos\ndurante o funeral.
+9df0ace3|dd0c1e27|X
+9e114d2a|c47dced3|"Dizem que Robert quer a paz, e que tenta provar isso indo a um funeral muçulmano. Mas eu sei a verdade. Ele não busca paz, e sim controle. Domínio sobre a terra e o seu povo. Não vou deixar que consiga."
+9e2b90d2|d5e0eb92|%1%
+9e6a7ed5|006ac72c|Todos os templários foram eliminados.
+9e86e762|137271f2|#\nAperte ½ para escolher as Facas de Arremesso.\nSegure ² para travar a mira no alvo\ne aperte ¤ para arremessar.
+9eab8888|609d8098|Atenção -\nVocê está longe demais para furtar.\nChegue mais perto.
+9eb02cc7|16edca67|Segure ¢ em BAIXO PERFIL\npara se misturar.\n\nMisture-se ao passar perto de soldados no\nReino para que eles não notem você.
+9eb3ec58|161a3f9a|#\nGanhe sincronização: cumprindo objetivos\nou continuando anônimo.\n\nPerca sincronização: matando inocentes,\ncaindo de muito alto ou se ferindo em combate.
+9eebc6f5|1ba85c38|MISTURAR-SE
+9f0e62d0|7dfb94e3|Sincronizando Memória de Nível 1\nNova Arma Obtida -\nEspada (¾)\nNova Arma Obtida -\nLâmina Oculta (¯)\nVocê pode praticar no pátio.
+9f121ba4|3dede75d|Bandeira do Informante
+9f87bd65|8e06f076|Defenda a Aldeia
+9fb418b1|df6fd2f0|#\nSegure £ para passar com cuidado por quem\ncarrega jarros.
+9fe810bd|2c710495|"Masun nos traiu mesmo! Ele acredita que a causa de Robert é justa, e está pronto para morrer por ela. Eu deveria ter cortado a garganta dele ali mesmo, mas não cabe a mim julgar o destino do homem. Vou levá-lo até Al Mualim."
+a0450cea|1cfb4ffd|ATACAR
+a08d39a2|c91ad08b|CORRER NA PAREDE
+a09694a6|2f6c8425|4 de setembro, 11:54
+a1087a2b|c6c03c78|Cidade: Damasco\n\nNome: Jubair Al Hakim\n\nTítulo: Principal Erudito de Salah Al'din\n\nLocal: Madraçal Al-Kallasah
+a14c457a|3f7b024c|Segure ² para iniciar o salvamento.\nSe você atacar algum soldado antes disso,\no salvamento vai falhar.\nVolte mais tarde para tentar de novo.
+a16a4ca6|c7a5f93c|"Sibrand, como outros que matei, estava convencido de que os seus irmãos trariam paz à terra libertando o povo das correntes da fé. Essa estranha Irmandade busca o mesmo que os assassinos. Mas os métodos dela são brutais e imprecisos demais. Admito que estou dividido. Entendo os objetivos deles, mas não aprovo a forma como tentam alcançá-los. Ainda assim, isso levanta perguntas. Se queremos a mesma coisa, não deveríamos trabalhar juntos? Talvez Al Mualim possa explicar."
+a16bc410|8a70771f|Todos os Marcadores
+a1947404|06ba4ac5|Fale com o líder do refúgio em Jerusalém
+a1947404|18da7a60|Fale com o líder do refúgio em Jerusalém
+a1ec4757|29492f73|Mapa obtido: mostra a posição\ndos guardas de Talal.
+a31ab7c3|0b198115|Jerusalém
+a34da117|3d187f38|Segure ³ e aperte ¤\nquando um inimigo começar a atacar\npara fazer um Contra-Ataque.
+a37e4423|32ca9432|"Sibrand, o novo líder dos Cavaleiros Teutônicos, está no Bairro Veneziano e comanda o porto de Acre. Três lugares devem trazer informações sobre ele: as docas, a leste do refúgio, entre a tripulação. A capela, a nordeste do refúgio, perto da cruz com vista para o porto. E o Portão de São João, ao norte do refúgio."
+a384d1a1|2a52de95|ícone da arma: %1%
+a39aa40c|ae2b45ce|ASSASSINATO FURTIVO
+a3d9014e|98b87b5d|Ponto de controle alcançado.
+a3e6e47e|d8f3081c|#\nVocê já tem o número máximo\nde facas.
+a3e9828d|e3f4e52e|BARRA DE SINCRONIZAÇÃO
+a40aa991|6a246303|TUTORIAL BEM-SUCEDIDO
+a4322c5a|c81a9c83|Encontre Robert e detenha-o
+a4491a46|4497d1ce|CÂMERA
+a4b1153b|d5662c19|Só eruditos e guardas podem\nentrar na fortaleza.
+a52426a3|edde89b8|Erro -\nMemória em gravação...
+a52d5e67|d4183e23|>Painel de Controles
+a5304148|c9ccab12|BLOCO DE\nMEMÓRIA 9
+a546d453|4f4b2d1a|Fuja e volte ao\nlíder do refúgio
+a56179f9|60c690a4|#\nOs Vigilantes ajudam você segurando\nquem está te perseguindo.\nProcure o ícone deles no GPS.
+a59600b1|41f428bf|para Damasco
+a5996e4f|1c07582b|Aperte ² para travar a mira,\ndepois aperte ¤ para atacar.
+a5a8cd19|a50cc4b7|Todos os Pontos de Observação do\nDistrito Médio de Damasco foram escalados.
+a5dc8e96|2ff9e640|Fracasso Concluído
+a5fab9ee|3635ed3b|Todos os cidadãos do Distrito Rico de Damasco foram salvos.
+a65306a1|8036af59|Tentar de novo
+a65484d7|4497d1ce|CÂMERA
+a6a5f0a5|6fe6881a|ACESSO NEGADO
+a6b31658|277e558e|Use ² para falar com o cidadão salvo.
+a7553273|9882e369|DISFARCE A CAVALO
+a764e685|5543bf7c|%1% \/ %2% Investigações Concluídas.\nFaltam %3% Investigações para\nacessar a Memória de Assassinato.\nSuba em pontos de observação para achá-las.
+a791b871|583e90a0|ESCAPAR DO AGARRÃO
+a7d91189|2e1505ea|NÃO
+a82a3ebc|7046ce60|"O Rei Mercador recebeu uma enorme quantidade de vinho. Está preparando outro banquete. Os preparativos não parecem incomodá-lo, embora o vinho seja proibido pela religião dele. Se ele ignora com tanta facilidade as leis do seu Profeta, imagino que outros atos ímpios vai cometer."
+a8c550cc|635ab030|>Tutoriais
+a8f4df49|c5687ace|ANÔNIMO
+a8fe76b6|89343974|%1% \/ %2% templários mortos.
+a912bf8d|8689c2b2|Aperte ‰ para centralizar a câmera.
+a934ff80|44f9bf2d|Pausa
+a9bc080f|0986093c|Direcional Esquerda
+aa10111a|829d6a94|disparar
+aa2b5d4d|a38f0461|Mover para Frente
+aa90e2ee|812746a9|Círculo
+aaacfbe8|d6279868|Acre
+aade3768|2d4f8f36|Templário Eliminado
+ab74f7c2|0a30549a|Escuta concluída com sucesso
+ab77f759|0ee2540e|Tutorial concluído com sucesso.\nTentar de novo?
+ab8aeadd|373d081d|resolução: %1%\ntaxa de atualização: %2%
+ab8bfeff|4cb21285|%1%\% das Bandeiras Hospitalárias coletadas em Acre.\n\nStatus: Memória Incompleta.
+abebc97a|d1ccb7aa|BLOCO DE\nMEMÓRIA 1
+ac860d63|cdccb15e|BLOCO DE\nMEMÓRIA 5
+acb6495c|65371a0f|%1% \/ %2% bandeiras encontradas no Reino
+acd8e6ee|5845c69b|%1% \/ %2% cidadãos salvos\nno Distrito Pobre de Damasco.
+ad280ae5|0ae8097f|Options
+adbef8ad|3ce26137|Segure ³ e aperte £\nna hora certa para escapar\ndo agarrão do oponente.
+ae0de3c6|a5a75310|ANDAR
+ae14bf59|a2512f3a|#\nBrigar com os punhos é aceitável.\nSacar a espada não é.
+ae1abf1e|ba0bcfaf|"Tamir confia pouco nos homens que trabalham para ele. Supervisiona tudo pessoalmente. Vou usar isso a meu favor. Ele vai estar ocupado demais para notar a minha aproximação."
+ae3c899a|8cbe6311|6 de setembro, 8:25
+ae5d4a39|9a57bcb8|Escolher perfil de jogador
+ae7e47b0|f4c00105|Reiniciando...
+aea3257f|0e044ef2|R3
+afd42f4d|2ffec5ce|Memória: Assassinato
+b018bbd9|e6077d5a|Volte a Masyaf e fale com\nAl Mualim
+b028e00f|d9130248|SALVAR CIDADÃO
+b0486cda|4fed19c1|defender
+b0e5757a|7782fe0a|>Câmera
+b1061b86|6046a619|Bandeira de Masyaf Coletada
+b147a961|deecc13f|AGARRAR
+b15823a2|60e286a7|Aliado
+b18165d4|312a2701|LÂMINA NA MULTIDÃO, DICA 1
+b3036cd4|498f738e|LEMBRETE 5
+b3113aa9|f5950207|Bandeira Templária Coletada
+b367dc52|e87f9af6|Aperte ¯ para escolher a Lâmina Oculta.\nAnde em silêncio até o alvo e chegue\nperto o bastante para matar.
+b3737475|820090cc|#\nUse esquinas fechadas e telhados\npara sair da linha de visão.
+b3826d70|e25ad773|Guilherme de Montferrat
+b38f9fa4|bbadec7e|Segure ³ e ¢ e empurre ƒ\npara pular sozinho de objeto em objeto.
+b3c4ef3e|fac98c66|Quadrado
+b40800c4|21697a83|"Al Mualim me enviou às ruínas sob o Templo de Salomão. Ele quer um artefato que os templários guardam aqui. Mas por que eu? Tarefas assim são para novatos. Pior ainda, pediu que eu bancasse a babá de Malik e Kadar. É melhor que eles não me atrapalhem."
+b41eb06c|71136b08|#\nQuando Exposto, mate alguns soldados para\nfacilitar a fuga.
+b425b8c3|a4f77b96|Os eruditos de Jubair estão destruindo\ntodos os livros de Damasco.
+b446165a|d3124513|ATENÇÃO - Sair da cidade reinicia\na sua Memória, e todo o progresso se perde.
+b479612e|30ef537c|MISTURAR-SE A CAVALO
+b4b01025|3cb79aa7|>Registro de Memória de DNA
+b4efa969|ee8a334e|Tamir
+b551e1d8|0d88933a|bem-vinda, Lucy
+b553dd65|6b4a90b1|ENTRADA - %1%
+b5542861|bca1b8d4|#\nArqueiros e soldados parados não são\nsubstituídos. Elimine os soldados da área\nantes de um assassinato para facilitar\na sua fuga.
+b55c6310|cbfd644f|Manchetes do Dia
+b566d94e|0e351bd4|Tamir - Damasco
+b59dadd0|9ecbccbd|"Talal também falou de uma irmandade e dos planos dela para a Terra Santa. Mas negou que vendesse escravos e insistiu que os estava salvando. Por que um traficante de escravos ajudaria alguém além de si mesmo? Al Mualim vai me ajudar a entender isso."
+b6138965|fdc42ecf|Travar Mira
+b623ebf5|10c441ce|Warren:\n\nSe esse garoto não vai nos dar o que precisamos, é hora de procurar em outro lugar. Copiei o David, do nosso departamento de Aquisições. Talvez ele consiga mais um ou dois sujeitos de teste para você, caso o Desmond seja aposentado. Se você precisa de um lembrete: O NOSSO TEMPO ESTÁ ACABANDO.\n\nEssa droga do aprimoramento do flúor vai nos colocar sob MUITA vigilância. Precisamos lançar no dia 21. Se esperarmos mais, corremos o risco de congelarem tudo durante a investigação. Tenho a sensação de que nenhum dos nossos amigos em Washington vai nos fazer favor desta vez. Cuidamos deles na época da eleição.\n\nLimpamos a bagunça no DIA, mas soube que um imbecil que carrega bagagem anda por fóruns e sites de malucos com histórias de assassinato em massa e de empresas escondendo tudo. De onde ele tira essas informações? O seu relatório dizia que o Líder do Projeto matou todo mundo lá embaixo antes de as nossas equipes de limpeza chegarem. Ainda não entendo como conseguiram estragar tudo desse jeito.\n\nEnfim, estamos tentando descobrir quem é esse sujeito para calar a boca dele, mas está difícil. Começo a me perguntar se ele não tem ajuda. Parece que ainda há alguns daqueles Assassinos desgraçados à solta. Basta um. Mas isso você já sabia. Fico pensando se o vazamento do flúor não foi interno, afinal... E, se foi, estamos lidando com um delator ou com algo pior?\n\nEstou quase tirando da tomada o seu Sujeito Dezessete. Então me traga resultados ou ponha outra pessoa nesse Animus.\n\n- Alan
+b6413099|a833a8b1|Analógico Esq. para a Esquerda
+b668517a|0d75cad6|ARMAS
+b67cdde9|6095a62a|Tamir está no souk.
+b6cacabf|d301d260|Majd Addin - Jerusalém
+b6d22de4|3c6d87cd|"Tantas armas! O bastante para quase mil homens. E são os ferreiros do Souk Al-Silaah que vão prepará-las. Quando este trabalho acabar, preciso descobrir tudo o que puder sobre quem financia essa empreitada."
+b6e68e21|52665e55|DISPARAR
+b71a354f|9d099dea|ATAQUE FORTE
+b76061cd|24c078ee|Mova ‰ para girar a CÂMERA.
+b78eb19b|91518de1|CONTRA-ATAQUE
+b79b51dc|061a9d08|Não foi possível salvar as conquistas. Reinsira a unidade de memória com o seu perfil de jogador.
+b7a6c0fe|849ea737|Guilherme de Montferrat - Acre
+b7df4eba|89b3058c|LUTA A CAVALO
+b8401a5f|cc3abc00|Trave a mira no alvo\npara começar a furtar
+b86368b8|0f09b8de|OPÇÕES\nTELA
+b8a8148c|2e9445f7|Mín
+b8e226b1|b2972ae3|Cabeça
+b91d68dc|46fe8bf3|Carta obtida: Sibrand logo vai se\nrecolher ao seu navio particular.
+b95a1582|c51899e6|Repetir o Tutorial?
+b982a5df|2d7d333c|#\nAche as pessoas que quer escutar com ‰\ne segure ² para travar.
+b99fc01c|7ce26b6d|L2
+b9a4b727|b2bf7c99|>Opções
+ba52247d|9cacde23|contra-atacar
+ba599521|11aa639c|"Jubair faz reuniões diárias na madraçal para falar aos seus alunos. Depois, os alunos saem às ruas levando a mensagem do mestre. Uma dessas reuniões está para começar. Acho que vou participar..."
+bb0497e1|82953bde|Mova ƒ para ANDAR.
+bb10ae4e|91857cab|Encontre o cesteiro.
+bb4c8cff|2c6a8224|Segure ²\npara travar a mira no alvo.
+bb52dbff|05c77245|"Fracasso! Mas a culpa não é minha. Se Malik não tivesse me segurado, Robert de Sablé estaria morto, e o artefato seria nosso. Al Mualim com certeza vai me dar razão."
+bb986660|af7da776|Buscando informações...
+bbb2dcfe|0349e704|Botão do Analógico Esquerdo
+bbb341a3|d6b84031|O sujeito não pode acessar esta memória no momento
+bbe149b4|cbfd644f|Manchetes do Dia
+bc57bb27|5dd5a959|Mapa de Acre atualizado...
+bc7df5b6|bcb28235|Encontre Al Mualim em Masyaf.
+bc81d4ea|af862b5f|Encontre e colete %1% bandeiras de Masyaf\ne volte para falar com o Informante.
+bc9687c9|17fffd46|Mestre Jubair:\n\nTemo que as suas suspeitas estivessem certas. Nós a seguimos, como o senhor pediu, e descobrimos que ela guardou mesmo os livros. Poderíamos tê-los pegado, mas achamos melhor que o senhor cuidasse disso pessoalmente. Afinal, ela é a sua esposa.\n\nAbaixo há um mapa que leva ao esconderijo dela. É um pequeno jardim, vazio a não ser por um relógio de sol e um banco.\n\nLamento que tenha chegado a esse ponto. Não deve ser fácil, mas tenho certeza de que o senhor fará o que é certo.\n\nSempre seu irmão,\n\nHakim
+bcf19b07|5c39d235|Mapa obtido: mostra a posição\ndos guardas de Majd Addin.
+bd00c29b|38d66185|ajustes de jogo
+bd17be2b|7e276e3d|sincronizar
+bd402ac9|0344eb7c|Falha ao atualizar a memória\nPara reiniciar, suma se estiver\nexposto e volte ao Informante.
+bd41e6ba|4fcbb1c9|Ataque Garnier enquanto ele cuida dos pacientes,\npois nessa hora ele se desliga do mundo ao redor.
+bd62ef8e|a254dd59|Reconecte o controle e aperte ¢ para continuar.
+bd946b0b|411890f0|Progresso: %1% \/ %2%
+be021a4b|604944af|Todos os cidadãos do Distrito Pobre de Acre foram salvos.
+be3c5363|f11b790f|"Parece que hoje vai haver uma execução, e Majd Addin estará presente. Na verdade, é ele mesmo quem vai executar. Preciso descobrir onde esse evento macabro vai acontecer."
+be5297fd|ef4d0e4a|AGARRAR E JOGAR
+be903a40|e4e48cc5|Animus Versão 1.28
+bea9ff9f|cc7c0d45|%1% \/ %2% Bandeiras dos Assassinos\ncoletadas em Masyaf.
+bf75c301|df44cdc7|EXPOSTO, DICA 6
+bf8610b6|80e4b050|SIM
+bf98cf2b|0df07fba|FURTO
+bfac8e12|b7dfe21c|Falha ao carregar. O dispositivo de armazenamento em uso foi removido.
+bff0b01f|0398b2e3|Se os portões da cidadela se fecharem,\na fuga vai ser escalando\nos muros.
+c030dbb5|0bbc40d8|misturar-se
+c03e462a|9a3a52ad|acessar mais\nmemórias
+c075f64c|4b169727|DESMONTAR
+c0921642|5948a8a1|Memória: Bandeiras dos Assassinos
+c0ac5964|01621b7c|INTERROGATÓRIO
+c0b3a930|b4b857c5|um momento, por favor...
+c0e7658d|355869ef|Distrito Rico
+c108764b|4595b8fd|atacar
+c128d9f8|d1258618|"Alguns criados falaram de um andaime deixado perto dos aposentos do Rei Mercador. Eu poderia usar a passagem por onde levaram o andaime. Isso vai me deixar mais perto do meu alvo."
+c136b104|6ba0dfd7|Sair da Memória?\nO que não foi salvo será perdido.
+c13f64b1|0d8976a1|Guilherme se recolhe aos fundos\nda cidadela quando o Rei Ricardo\no desafia.
+c14a618d|c0df07de|Todos os alvos foram assassinados. Volte ao Informante para concluir esta memória.
+c183ee69|f4fd7b95|TRAVAR PARA LUTAR
+c201506f|039e44d2|%1% \/ %2% Bandeiras Teutônicas\ncoletadas em Acre.
+c21095cf|555cb9da|Guilherme vai estar distraído hoje\ncom a visita de Ricardo.
+c23e9709|ac68b080|PASSO LIVRE
+c24d1f4d|d4f023cf|#\nO GPS no canto inferior direito da tela\nmostra o próximo objetivo e outras\ninformações.
+c25318f7|3cd13a3f|#\nChegue a um Ponto de Observação para revelar parte\ndo mapa. Procure no alto as águias voando em círculos.
+c2c87ff8|147c5901|Encontre e colete %1% bandeiras de Masyaf\ne volte para falar com o Informante\nantes que o tempo acabe.
+c2cc8297|d29d9131|Você foi rebaixado!
+c2fe7c54|bd8d9fa3|Seguem as Negociações Sobre as Consequências do Surto de L-11:\nQuase 6 anos depois, houve pouco avanço no trato das consequências do que os livros de história hoje chamam de "A Segunda Peste". Com quase 96% da população dizimada em 3 meses, o continente africano está praticamente desabitado. Planos de dividir o continente enfrentam forte resistência e acusações de neocolonialismo. Um manifestante disse: "Sejamos cem ou cem milhões, esta ainda é a nossa casa, e ninguém tem o direito de tirá-la de nós."
+c3175020|f6397b68|Todos os Pontos de Observação do\nDistrito Rico de Damasco foram escalados.
+c31980fa|759f6972|#\nQuando Exposto, segure ³ e £ enquanto\nse move para dar um Tranco.
+c3b78f3f|59ffa702|Volte a Al Mualim
+c3e899ff|60316ba3|Garnier de Naplouse
+c40e436b|78f2a8be|Mapa obtido: mostra a posição\nde Robert durante o funeral.
+c41aa37f|53503383|Cavalgue até Arsuf e assassine Robert
+c43a502d|a9a58d8c|soltar
+c4855de6|94d32685|Majd Addin
+c4dead6c|04e32d0e|câmera de fuga
+c4dead6c|de8df977|#\nQuando aparecer "Câmera de Fuga" na tela,\naperte µ para ver quem está te perseguindo.
+c4dee681|ab1ad0e7|Refúgio
+c52251e4|e6077d5a|Volte a Masyaf e fale com\nAl Mualim
+c53edcee|ed2c2f69|#\nAtraia os soldados para longe do posto com\num cadáver. Mate em silêncio um soldado\nda área ou jogue um arqueiro de cima\nde um telhado próximo.
+c5e6ee88|856cdb36|SUMINDO
+c6012a86|6c10ae98|Segure ²\npara praticar as suas técnicas de luta.
+c64c1fa7|1913250b|"Majd Addin, o atual regente de Jerusalém, é um dos três homens que Al Mualim me mandou matar. Malik citou alguns lugares onde posso saber mais sobre ele. Devo procurar perto da mesquita, a sudoeste do refúgio, perto da igreja, ao sul do refúgio, e nas ruas próximas a uma sinagoga."
+c69723a1|1d341706|>Ícone da Arma
+c6d1e64a|43b7d0c7|Segure ³ e mova ƒ para CORRER.
+c76d1c5e|1a2c9d91|Aperte ²\npara tentar salvar um cidadão.
+c77c79fe|7bcf700c|"Talal, um traficante de escravos astuto, tem um armazém na barbacã norte cheio de gente tratada como gado. Ele os inspeciona todos os dias e os prepara para a viagem. Sabendo exatamente onde estão os guardas, só preciso atacar na próxima inspeção."
+c78587b9|6ea7cf78|Desafio do Informante: Escolta
+c8104246|7dc5e4b4|7 de setembro, 6:47
+c84f7bd8|fac02131|#\nAcerte o tempo dos Ataques Rápidos para fazer um combo.
+c856696b|6890c43c|Todos os cidadãos do Distrito Médio de Damasco foram salvos.
+c8c4d132|1a92e944|Sincronização de DNA ampliada
+c91f5439|8c2c21b6|ESCALAR
+c949524e|82219221|#\nMatar civis inocentes causa\nperda de sincronização.
+c95ec1c4|768bff5d|Mapa obtido: mostra a posição\ndos guardas do Rei\nMercador.
+c960b261|b1f2ce9d|Alan Rikkin
+c975c05e|cbaa7078|"Fui enganado! Robert já deixou Jerusalém há muito tempo. Ele vai para Arsuf, e é para lá que eu vou também. Só espero não chegar tarde demais. Se Robert convencer Ricardo e Salah Al'din de que somos o inimigo, os Assassinos serão destruídos. Não podemos resistir às forças unidas dos exércitos sarraceno e cruzado."
+c9dac32a|f994697e|Falha ao carregar as opções. O dispositivo de armazenamento em uso foi removido.
+ca47f101|2457a481|armazenamento: %1%
+ca641879|a0c2d986|Mover para a Direita
+ca789770|696486e0|bem-vindo, Vidic
+ca7ffa7f|f04a2edd|OPÇÕES\nJOGO
+caae1a4f|08d55c19|Assassinato do Informante
+cab3d88d|c6b3358b|VIGAS
+cb0ead09|72674b45|Memória Ribonucleica - Adicionais
+cb31562e|9960649c|FURTAR FACAS
+cbb60bfc|04077ff4|brilho: %1% \/ %2%
+cbb87549|c7441a0f|passo
+cbcb86e9|ae2eadc4|Aperte ²\npara iniciar a missão de Furto.
+cbf68a9c|eb817240|>Armazenamento
+cc1c14c0|0344eb7c|Falha ao atualizar a memória\nPara reiniciar, suma se estiver\nexposto e volte ao Informante.
+cc2c93c5|7b7d0b0d|VIGILANTES
+cc4b6b69|b22d9297|Cidade: Damasco\n\nNome: Tamir\n\nTítulo: Mercador do Mercado Negro\n\nLocal: Souk Al-Silaah
+cc649a11|8fbc3953|Todos os Pontos de Observação do\nDistrito Pobre de Jerusalém foram escalados.
+ccb21ab3|d9130248|SALVAR CIDADÃO
+cccfc03a|d1eb3312|Memória de Interrogatório Concluída
+cd03c3c4|5543bf7c|%1% \/ %2% Investigações Concluídas.\nFaltam %3% Investigações para\nacessar a Memória de Assassinato.\nSuba em pontos de observação para achá-las.
+cd0940d3|cd2f6384|"Dizem que Talal prefere o arco. Numa luta, vai tentar se afastar do inimigo e matar de longe. Vou chegar até ele antes que arme a primeira flecha."
+cd1e8a83|1cbc23be|Você está Exposto.\nCorra, escale prédios e vire\nesquinas fechadas para sair da\nvista de quem te persegue.
+cd57ef9a|79391fe9|Falha ao carregar. O jogo salvo parece estar danificado e não pode ser usado.
+cd6eec76|aabe38a6|CONQUISTAS\nDO ANIMUS
+cd8f7a51|951e529d|sensibilidade Y: %1% \/ %2%
+cd9840a1|de1191ed|"Os homens de Robert estão trabalhando com a guarda de Jerusalém para proteger o cemitério durante o funeral de Majd Addin. O dobro de guardas seria um problema, mas este mapa me dá vantagem. Sabendo onde eles estão, basta eu evitá-los."
+cd9e6c1a|baf8cf19|sincronia vertical: %1%
+cdb1ea1a|bb71092b|"Este mapa mostra os caminhos dos guardas de Sibrand no distrito do porto. Vou mantê-lo por perto caso eu passe por lá, e acho que vou passar."
+cdbcb3e0|5a0a5521|visão de águia
+cddb5008|4222ebcc|Bandeiras
+ce141194|d89148d3|Fale com o Informante.
+ce730dec|0d87bdbd|"Tamir vai se reunir hoje com os seus mercadores no Souk Al-Silaah para tratar de uma venda muito importante. Inseguro como é, estará concentrado só no trabalho, ignorando tudo ao redor. Aproximar-me nesse momento é o mais sensato. É quando vou atacar."
+ce8d40b5|ba60605e|#\nSiga o orador até um lugar isolado e\nbata nele até que ele fale.
+ce972aab|4f4b2d1a|Fuja e volte ao\nlíder do refúgio
+ceb357cf|ca28372e|>Repetir
+cefc3025|24dc7d6e|PRIMEIRA PESSOA
+cf247f5c|4bd8daa1|Direcional para Baixo
+cf35c4cb|f59bdebf|Teclado e Mouse (5 Botões)
+cf3cc5b0|73fe0c19|%1%\% das Bandeiras dos Assassinos coletadas em Masyaf.\n\nStatus: Memória Incompleta.
+cf720277|8028db14|>Sistema GPS
+cfbfc064|aea42391|Todos os cidadãos do Paraíso foram salvos.
+cfca1893|4a3ce23e|Templo de Salomão - Jerusalém
+d047ec5d|25ded1d7|O alvo foi eliminado.\nVolte a Al Mualim.
+d047ec5d|d3ad5e55|Robert nunca esteve no funeral.\nCavalgue até Arsuf e encontre Robert.
+d09da4cf|2a79d5cf|OPÇÕES\nCONTROLES
+d09da4cf|edd2e596|OPÇÕES\nCÂMERA
+d0b239de|c72107f9|ela se matou. algo sobre um caso com um garoto chamado Neumann. onde se ganha o pão não se come a carne. agora esquece isso.\n\n---------------------------------------------------------\n\nHora: 4 set - 14:15\nDe: Nancy Nilop\nPara: Lucy Stillman\nCC: Alan Rikkin, Warren Vidic\nAssunto: Re: Processo nº 1394 [Leila Marino]\n\nSrta. Stillman,\n\nInfelizmente não posso mais responder à sua consulta. Copiei Alan Rikkin neste e-mail. Por favor, envie a ele qualquer outra pergunta. Obrigada.\n\n---------------------------------------------------------\n\nHora: 4 set - 12:02\nDe: Lucy Stillman\nPara: Nancy Nilop\nAssunto: Re: Processo nº 1394 [Leila Marino]\n\nNancy:\n\nNão entendo por que é tão difícil ter acesso a essa informação. Nunca ouvi falar de uma empresa capaz de declarar o laudo de um legista como "informação de sua propriedade". É ridículo. Ela era minha amiga. Só quero saber o que aconteceu com ela.\n\nLucy
+d0cf53a0|cbfd644f|Manchetes do Dia
+d0d359ee|4b8f76b4|LEMBRETE 3
+d0d947ca|a09294bc|Analógico Esq. para Baixo
+d0e8ad02|983dc243|%1%\% dos cidadãos do Distrito Médio de Jerusalém salvos.\n\nStatus: Memória Incompleta.
+d118340f|a85c1e81|VISÃO DE ÁGUIA
+d12cdf73|d3215e4f|#\nSegure ³ e ¢ enquanto move ƒ para disparar.
+d143787d|efd21efa|Quer mesmo sair?\nO que não foi salvo será perdido.
+d162e9a1|80ca2fb8|Memória: Bandeiras Teutônicas
+d1dfbe4c|e9fcf18f|sair
+d1eded2e|ff28152f|Escolte o Informante em segurança até o destino.
+d1fd8c0b|d29f1960|"Alguns guardas de Garnier abandonaram os postos. Os arqueiros que patrulham o telhado estão em desvantagem. Só preciso de alguns segundos para abrir caminho."
+d20e24c9|55af5a09|FORA DE VISTA
+d23771de|caccaca5|BLOCO DE\nMEMÓRIA 8
+d2393a82|4779dc27|COMPORTAMENTO SOCIAL, DICA 1
+d24625d6|7ab8f437|Todas as bancas foram destruídas.\nTrave no Informante\npara concluir esta memória.
+d248a066|f09197c8|%1%\% dos Pontos de Observação do Distrito Médio de Damasco escalados.\n\nStatus: Memória Incompleta.
+d2850da7|b5dcefdb|"Al Mualim é o décimo templário?! Não pode ser! Todos esses anos busquei nele força e orientação. A palavra dele sempre foi a verdade. E agora me dizem que foi tudo mentira? Não. Mesmo na morte, Robert tenta envenenar a minha mente. Ou será que não? Lembro do cuidado com que o Mestre evitava as minhas perguntas e mudava de assunto quando eu ia fundo demais. Era respeito o que ele queria me ensinar? Ou obediência cega? Ignorar a verdade de propósito. Só há um jeito de responder a essas perguntas: preciso encontrar Al Mualim."
+d2f50949|29f58f53|#\nPara fugir de uma luta, solte ² para soltar a mira.\nSegure ³ e ¢ e mova ƒ\npara DISPARAR para longe.
+d31d4926|9efd45e6|#\nVocê soltou a mira do alvo (²).\nSair do tutorial?
+d35faeb6|0344eb7c|Falha ao atualizar a memória\nPara reiniciar, suma se estiver\nexposto e volte ao Informante.
+d370434c|0b198115|Jerusalém
+d3c7c2a3|b2ab368e|Aperte ² para iniciar o salvamento.\nSe você atacar algum soldado antes disso,\no salvamento vai falhar.\nVolte mais tarde para tentar de novo.
+d3ef7e26|5ea45eaf|>Elementos da Tela
+d41d8755|91a68f86|Damasco
+d46b1037|d288b315|>Conquistas
+d471a8f2|9f856682|Assassine Al Mualim
+d471a8f2|a6639e21|Assassine Tamir
+d4ce0b4b|ad96e10e|Talal inspeciona o armazém todos\nos dias. Ataque na próxima inspeção.
+d4d4be19|0344eb7c|Falha ao atualizar a memória\nPara reiniciar, suma se estiver\nexposto e volte ao Informante.
+d4f86745|5f6a80bb|#\nCentralize a câmera com ‰ nos cidadãos\nque você quer escutar.
+d527e7d6|967bcc7d|INDICADOR DE TESTEMUNHAS
+d5db5b0d|7f3cfc68|Salvar Cidadão
+d5eb91aa|7c2f6ec2|#\nAperte QUALQUER BOTÃO ao ver uma falha\nna imagem durante uma cena para assistir\nde outro ângulo.
+d6586f7b|2528c1ef|sair do Animus
+d6850d6b|ffb575f8|Líder de Projeto nº 9
+d6c4b1e8|2926e46e|equipe de desenvolvimento do Animus
+d73b9d11|a19a8c3f|agarrar
+d74087f6|8fd91fef|Administração
+d7428181|97d9458a|%1% \/ %2% Bandeiras Templárias\ncoletadas em Acre.
+d75200d0|cf16859a|"Os eruditos devem causar confusão na entrada da praça da execução. Se eu entrar na hora certa, eles podem ser uma boa distração para os guardas."
+d753912d|8f3d4631|Re: Processo nº 1394 [Leila Marino]
+d761a0ed|2bbeee17|OBSOLETO: Armadilha Física
+d786385d|3213d70c|"Jubair parece obcecado em destruir todas as obras escritas da cidade. E a cada dia parece reunir mais gente para a sua causa. Eles se juntam a ele na Madraçal Al-Kallasah. É lá que ele pode ser encontrado, cercado pelos seus homens mais leais."
+d818b79e|1631de34|#\nContinue escondido até o seu status mudar\npara Misturado.
+d865a6eb|1ee0c88f|Salvando...
+d88d9298|662d874a|00062677\n\n--------------------------------------\n\nHora: 6 set - 16:35\nDe: Alan Rikkin\nPara: Warren Vidic\nAssunto: Re: senha\n\nVou ligar para a Segurança por você. Olhe o seu e-mail daqui a pouco.\n\n--------------------------------------\n\nHora: 6 set - 16:32\nDe: Warren Vidic\nPara: Alan Rikkin\nAssunto: senha\n\nnão consigo entrar no computador. pede uma senha.\n\n--------------------------------------\n\nHora: 6 set - 16:00\n\nDe: Alan Rikkin\nPara: Warren Vidic\nAssunto: Novidades\n\nWarren:\n\nBaixei a nossa análise das suas últimas descobertas no terminal seguro da sala de reunião. É CRUCIAL que você a revise e nos responda com qualquer comentário.\n\nNão podemos continuar a busca até você aprovar.\n\nPor favor, trate isso como prioridade.
+d8c5800c|225d6c63|Aperte ²\npara travar a mira, de longe, em quem vai furtar.
+d907a6c0|8d32fe63|híbrido
+d9138fcf|1c5de491|#\nFicar em BAIXO PERFIL é uma boa forma\nde evitar confrontos.
+d918967f|076d3978|SALTO DE FÉ
+d93ebb3a|c55620db|carregar a última memória
+d94902d4|3519f1b3|>OK
+d94ea58d|d6954334|LUTA, DICA 1
+d97d8864|fc81a1ca|"Ao primeiro sinal de problema, os portões da cidadela vão se fechar. Se isso acontecer, a minha única saída vai ser escalar os muros da fortaleza."
+d9896846|8dfef1bc|O Rei Mercador vai aparecer\ne falar ao povo\ndurante o banquete.
+d98e7db2|7ad6eb0a|SALTO A CAVALO
+d9a415e9|0f045085|R2
+d9ca4cdb|58a20706|Ataque Majd Addin durante a\nexecução de hoje. Ele vai estar perto da\nborda oeste do Templo de Salomão.
+d9da76f3|2e33a644|Volte ao líder do refúgio
+da372a60|d71321e8|Mapa do souk obtido: os telhados a\nnordeste se ligam facilmente\nao pátio central.
+da3d5d59|ab08eef2|Assassin's Creed saved game
+daa71e91|da2403b2|sensibilidade X: %1% \/ %2%
+db583c67|d2763262|>Barra de Sincronização
+db813df5|ceccb2f1|BLOCO DE\nMEMÓRIA 4
+dba59281|f7524131|BM %1%: 
+dbfd0ed7|24599f11|MAPA
+dc105713|5df4acde|Assassine Guilherme de Montferrat
+dc105713|9a4c6079|Assassine Sibrand
+dc105713|dbe45a78|Assassine Garnier
+dc8e8692|cc2658f8|Aperte £ para agarrar e use ƒ\npara jogar o oponente.\nTente jogá-lo em cima de bancas\nde mercadores ou andaimes.
+dcad09dd|d9309e57|RESTRIÇÃO DE ARMAS
+dccc8c2d|74c3f145|%1%\% dos cidadãos do Distrito Pobre de Damasco salvos.\n\nStatus: Memória Incompleta.
+dce16b9d|d178945b|Todas as bandeiras foram coletadas. Volte ao Informante para concluir esta memória.
+dd2507e1|0344eb7c|Falha ao atualizar a memória\nPara reiniciar, suma se estiver\nexposto e volte ao Informante.
+dd4148b1|de03305b|%1% \/ %2% Pontos de Observação\nescalados no Distrito Médio de Jerusalém.
+dda4dfb1|9332c943|#\nVocê pode furtar Facas de Arremesso\ndos capangas.\nEles usam capuz de couro\ne levam facas no cinto.
+ddabcb7e|91a68f86|Damasco
+ddc17f59|43b7bdc3|Tamir está no souk, ocupado\npreparando uma grande remessa\nde armas. É a hora de atacar.
+dde56f58|dc245d42|Cruz de Jerusalém Coletada
+de103b97|28076b83|Mapa obtido: mostra onde Jubair\nvai queimar livros. Procure a fumaça.
+de731888|58de2bc5|%1% \/ %2% Pontos de Observação\nalcançados no Paraíso.
+ded0fa2b|7cc8a852|#\nAche as pessoas que quer escutar\ncom ‰ e aperte ² para travar.
+def86bd6|a473ff53|OPÇÕES\nGERAL
+df6c7096|dde1d744|Avançar a memória até Masyaf?
+df856dad|d8dfb383|empinar
+dfb0451d|d9498de3|Botão do Analógico Direito
+e02cb820|93dbe85a|Aperte £ para agarrar.\nJogue na direção desejada com ƒ.\nTente jogá-lo em bancas de mercadores ou\nandaimes.
+e0540b8c|057616d2|Re: Sua caneta
+e06c0220|f9e98021|#\nHabilidade Perdida: Recuperar Equilíbrio\n\nHabilidade Perdida: Esquiva\n\nArma Perdida: Facas de Arremesso Extras
+e091caeb|76a92de2|Há muitos marinheiros bêbados\nno porto.
+e0d1fc46|b349419c|Tem certeza de que quer apagar este perfil?
+e0de5065|882b6462|Desafio do Informante: Escolta.
+e145e997|40e810ce|Irmão-\n\nTemo que os nossos planos tenham sido descobertos e que não possamos mais nos encontrar. É melhor você desaparecer antes que os homens de Al Mualim o achem. Eles não podem saber da minha traição, ou tudo pelo que trabalhamos será desfeito. Deixei algum dinheiro para você perto do cipreste morto. Pegue e vá para Damasco. Perca-se no meio do povo de lá. Quando as coisas se acalmarem, entrarei em contato de novo.\n\nQuanto a mim, não posso partir sabendo que Al Mualim continua negando a liberdade a estas pessoas. Um novo mundo está chegando, um mundo sem guerra, sem medo e sem dor, então devo ajudá-las como puder. Você deve me achar um tolo, mas preciso ficar em Masyaf. Estarei perto do centro da aldeia, no palco, chamando os meus irmãos e irmãs. Talvez eu consiga fazê-los ouvir. Talvez eu consiga fazê-los entender.\n\nQue o Pai da Compreensão o guie.
+e165d6d2|0546a365|Garnier de Naplouse - Acre
+e18bdc96|8f9da01d|ESTADO CRÍTICO
+e20993a7|3b61cb75|Pés
+e20c0e75|f6fbb1d2|Os Vigilantes são aliados.\nUse-os para segurar os soldados que te perseguem.
+e281f348|0cf3b611|Bloco de Memória 6
+e2d98e27|82bb0459|Analógico Direito
+e30acd17|e35b8a3a|Memória do ancestral sincronizada\nGravando...
+e32dfda5|6e0ecb3c|"Será possível? Garnier estava ajudando quem vivia no hospital? Ele falou em curá-los da loucura com ervas e extratos. Alguns até eram gratos pelo trabalho dele. Era um louco e um carniceiro. Como esses homens viam bondade em alguém tão claramente voltado para o mal? O que foi que deixei de enxergar? Devo contar isso a Al Mualim."
+e3b94a73|342a2bba|LÂMINA NA MULTIDÃO, DICA 4
+e3d1201f|4879ddba|COMPORTAMENTO SOCIAL, DICA 2
+e44baa62|cd0ec436|Espada
+e44e43cf|929b1b03|Ataque o Rei Mercador quando\nele aparecer no banquete para\nfalar ao povo.
+e45c3534|af8ae892|acessar os arquivos\nde ajuda do Animus
+e464ad7a|11c28921|OPÇÕES\nÁUDIO
+e4875408|8bbfbd01|Atenção -\nVocê está longe demais para interrogar.\nChegue mais perto.
+e49d22c6|5a3f1213|Alguns eruditos vão tentar\nentrar na área da execução.
+e4af276a|9eb5bb49|Câmera para Baixo
+e4b92027|a022330d|Tem certeza de que quer sair do jogo?
+e507d975|1990f07b|%1%\% dos cidadãos do Distrito Pobre de Acre salvos.\n\nStatus: Memória Incompleta.
+e514bbdf|faf8d8c2|BLOQUEAR
+e54ac1e8|cf994a25|Todos os Elementos
+e595aede|4f4b2d1a|Fuja e volte ao\nlíder do refúgio
+e5e98843|f8169429|#\nSuba nos Pontos de Observação para achar\ntodas as Investigações.
+e5ec3751|10f3bc5d|Bloco de Memória 2
+e5edda40|cbfd644f|Manchetes do Dia
+e6971942|4639dd1c|#\nA entrada do Refúgio dos Assassinos fica no telhado.
+e69afad1|cbae8d4c|>Continuar Sessão
+e6b9ccbf|d0656456|#\nAvançar Memória
+e6d2da74|0b5ee560|Sincronizando Memória de Nível 8\nNova Habilidade Obtida -\nMestria com Lâmina Curta (Dano)\nVocê pode praticar no pátio.
+e738a059|1d5c1cd7|Analógico Dir. para Baixo
+e79c09de|a08a8c80|Mapa obtido: mostra a posição\ndos arqueiros de Guilherme.
+e7c5918b|ad83ddb4|%1% \/ %2% bandeiras encontradas em Damasco
+e7ea4e5e|51695bef|Aperte ¯\npara escolher a Lâmina Oculta.
+e8782f30|f913daab|Escuta reiniciada
+e88f2be3|938cf28a|Teste Fracassado
+e8a6bf10|d99547ed|LUTA, DICA 2
+e8ae2cde|061aab62|REINO
+e8ae2cde|16d67826|DAMASCO
+e8ae2cde|1adcb4c8|ACRE
+e8ae2cde|74d974a7|TEMPLO DE SALOMÃO
+e8ae2cde|9b714c70|MASYAF
+e8ae2cde|d99010b4|ARSUF
+e8ae2cde|f7288915|JERUSALÉM
+e8b32827|5649cdf2|#\nFurte capangas com £ para conseguir\nFacas de Arremesso.
+e8b44903|e7eb6ca4|Atenção -\nPerto demais para furtar
+e8b60a34|051ff91f|#\nA melhor defesa é o contra-ataque.\nUse contra-ataques quando estiver cercado\npor vários inimigos.
+e952310c|e0691331|Todos os cidadãos do Distrito Rico de Acre foram salvos.
+e99ed301|382cc743|%1% \/ %2% Pontos de Observação\nescalados no Distrito Pobre de Damasco.
+ea34a39d|5ecf5f48|Bandeira Sarracena Coletada
+ea876679|8a011fa8|Ativador de Movimento da Câmera
+ea9ba542|6d80fa84|Todas as Cruzes de Jerusalém foram coletadas em Jerusalém.
+eb12f30e|cc9b0d37|>Geral
+eb2147a4|e9705e4b|%1%\% dos cidadãos do Paraíso salvos.\n\nStatus: Memória Incompleta.
+eb2cbab7|1e937325|Robert de Sablé
+eb8fc561|6f284976|ESCUTA
+ebe8886a|ba6f1a51|Fale com o líder do refúgio em Damasco
+ec336665|86f1081d|Avançar Memória
+ec473aec|d5b3721c|Segure ³ e aperte ¢\npara esquivar de um ataque. Depois\nvocê pode emendar um ataque normal.
+ec5aba5f|7788d9a1|Segure ³ e £ enquanto se move\npara DERRUBAR quem estiver no caminho.
+eca4b179|dd0c1e27|Quadrado
+ecc198e4|3c001700|acessar o painel de\nconfigurações do Animus
+ed42014c|cd34e228|#\nSTATUS SOCIAL: Fora de Vista (Amarelo).\nO inimigo não está mais vendo você.\n\nESCONDA-SE NO JARDIM DO TELHADO.
+ed445cda|061d19e0|nada. volta ao trabalho pfv. temos um prazo\n\nps pq vc assina os emails? ta escrito ali em cima de quem é\n\n---------------------------------------------------------\n\nHora: 3 set - 21:05\nDe: Lucy Stillman\nPara: Warren Vidic\nAssunto: Leila...\n\nVocê falou em "acabar como a Leila" mais cedo. O que quis dizer?\n\n- Lucy
+ed4deca6|da44c5e8|EXPOSTO, DICA 3
+ed987bf5|9406d3b6|Somente Teclado
+ee047f89|95ece0a7|Cidade: Acre\n\nNome: Guilherme de Montferrat\n\nTítulo: Senhor de Acre\n\nLocal: Cidadela
+ee0b3bf8|d97438cc|Memória Bloqueada
+ee1831fd|7e60fe7c|%1%\% das Bandeiras do Rei Ricardo coletadas no Reino.\n\nStatus: Memória Incompleta.
+ee507159|5069ef0f|#\nVocê estava sem a Visão de Águia\nporque o seu DNA não está totalmente sincronizado.
+eedb8172|57abb448|5 de setembro, 10:08
+ef350318|00772296|Eruditos
+ef58a4ee|2e33a644|Volte ao líder do refúgio
+ef5e8fd3|5b8583a9|"Depois que os guardas me notarem, seria bom ter um ou dois homens do meu lado. Eles distrairiam os guardas e me dariam tempo para fugir. Devo procurar homens assim. Fazer amizade com eles. Trazê-los para a minha causa."
+ef64965f|a8028d48|Sincronizando Memória de Nível 4\nNova Habilidade Obtida -\nAgarrar Beirada (Aperte £)\nNova Habilidade Obtida -\nEscapar do Agarrão\nVocê pode praticar no pátio.
+ef8b5473|fba54e2a|>Mapas
+efc9ee46|0bb81b19|5 de setembro, 15:00
+efd15691|3540f2f6|"Malik trouxe o inimigo até a nossa aldeia. Preciso proteger o meu povo. Vou até lá salvar quantos eu puder."
+efdbce2d|25d0e6ae|#\nAperte ¯ para escolher a Lâmina Oculta.\nAperte ¤ para acabar com o inimigo.
+f01f35b2|0fbd7a41|#\nNenhum: Anônimo\nAmarelo: Soldado distraído ou desconfiado\nVermelho: Soldado em alerta\nPROVOQUE O SOLDADO COM UM SOCO, UM ESBARRÃO\nOU PULANDO ONDE ELE POSSA VER VOCÊ.
+f021754a|11a88888|Iniciando Impressão de Memória...
+f03588ba|f24820c0|escapar
+f05d25a9|11a88888|Iniciando Impressão de Memória...
+f0a91177|ad097f19|Os Eruditos são um esconderijo que anda.\nUse-os para passar pelos postos de guarda.
+f0e63e29|f901f7d9|Nenhum Dado Disponível
+f139ec74|fa8ba2ab|Assédio a Cidadão
+f15f350e|85911f9c|voltar à memória atual
+f17378ed|9054e93c|Aperte ¤ logo depois de um Passo\npara quebrar a defesa do inimigo.
+f1f63277|39b85b0e|CÂMERA DE FUGA
+f21af846|9a905253|As configurações de vídeo foram alteradas. Quer manter estas configurações?\nVoltando ao anterior em %1% segundos...
+f241bbb4|6a653b33|Sujeito nº 16
+f24ee008|28aa9376|Desafio do Informante: Corrida nos Telhados
+f25063b4|f6e337bc|assassinar
+f2939cfa|304ff7fb|Nenhum
+f2d1c4ac|55da3017|EU SEI
+f2f33dd6|eab3178d|volume: %1% \/ %2%
+f31fb739|9d2fbb38|Todas as Bandeiras Sarracenas de Damasco foram coletadas.
+f3bec2d9|eea77bd0|desmontar
+f3d017c9|2686c22d|Vigilantes
+f493127b|6d92947d|"Guilherme e o Rei Ricardo vão se encontrar hoje e, pelo histórico deles, não vai acabar bem. Depois, Guilherme vai voltar à cidadela e descontar a frustração nos homens lá dentro. Os acontecimentos do dia com certeza vão distraí-lo, e me dar a chance perfeita de atacar."
+f49791c9|b5f3df8a|Jubair prepara uma reunião\nna Madraçal Al-Kallasah.\nÉ a hora de atacar.
+f4c27ddc|ed92a1d0|REFÚGIO DOS ASSASSINOS
+f4c8b29e|28b25199|Méd
+f4e67032|6f284976|ESCUTA
+f53c54f8|25ded1d7|O alvo foi eliminado.\nVolte a Al Mualim.
+f5456e3a|da18fbe5|Teste Concluído
+f593de92|8b78d6d5|%1% \/ %2% outros objetivos
+f5a3535a|ac68b080|PASSO LIVRE
+f5bd3ad2|9719042f|TRANCO
+f5e18895|cdfa1352|Distrito Médio
+f61a77b1|40159c54|Desafio do Informante: Assassinatos
+f62aa5ac|cbfd644f|Manchetes do Dia
+f6f13589|de2c0635|STATUS SOCIAL:\nExposto, Fora de Vista, Sumindo,\nSumiu, Anônimo.\n\nANDE ATÉ O SOLDADO.
+f7486a77|a900e56b|Aperte ¼ totalmente sincronizado\npara usar a Visão de Águia.\nOs alvos de assassinato aparecem em dourado.
+f78c2520|9a5e2ef1|Mapa de Masyaf atualizado...
+f7d0ab2e|11b154ab|Bandeira Teutônica Coletada
+f7e55f83|c1f97065|OBSOLETE:\nThis is a the estimated length of our text line\nShould I use this one instead?\nOr simply use a sentence in between
+f7fe38d3|95581874|Atenção -\nVocê está longe demais para travar no Informante.\nChegue mais perto.
+f8571a30|7dbfceca|furtar
+f860e560|1fbd2e8c|Mapa obtido: mostra o souk\nonde Talal vai se esconder\nse fugir.
+f8978f08|cbfd644f|Manchetes do Dia
+f89db20c|5bafbbb0|>Programa VIP
+f8aee380|4cb25c0c|QUEBRA DE DEFESA
+f8cca575|5bf343d3|para a Cidade
+f94fdcd4|bf5851be|4 de setembro, 13:00
+fa015e5b|5906e169|#\nVocê pode atacar a cavalo\napertando ¤ em ALTO PERFIL.
+fa3d7b76|5a8ccab0|Todos os arqueiros foram assassinados. Volte ao Informante para concluir esta memória.
+fa68b299|7cda5804|%1% \/ %2% Pontos de Observação\nescalados no Distrito Médio de Acre.
+fa9f13aa|b445ed49|balançar
+faab4de9|14ef36bd|monitoramento do Programa Ubisoft
+fab873de|7158e9b3|avançar a memória até Masyaf
+fabc343f|7ddbf133|#\nAperte ¢ para dar um passo até o inimigo.
+faed30c7|cb690660|Assassine Robert
+faed30c7|d8ff6aa8|Assassine Majd Addin
+faed30c7|faba1ad8|Assassine Talal
+fb0fcf17|6335e1c8|Segure ³ e ¢ e mova ƒ\npara pular de um objeto para outro.
+fb9a3834|fa21a537|"Al Mualim quer eliminar Jubair, o principal erudito de Salah Al'din. Devo conseguir mais informações sobre ele ao sul do refúgio, perto da academia e da torre de guarda. Também posso procurar a leste daqui, perto do hospital."
+fb9da704|1778e303|Assassine todos os alvos sem ser visto\ne volte ao Informante\nsem ficar exposto.
+fbb18131|25b223ab|Visão de Águia\nAperte ¼ parado e totalmente sincronizado:\nBranco = Informação\nAmarelo = Alvo de assassinato\nVermelho = Soldados\nAzul = Aliados
+fc342b3e|eda1ef66|MEMÓRIA\nPAUSADA
+fc65924f|3c9ddce8|Paraíso
+fc798d68|8415fec3|GPS
+fca2a6fb|c2954bc2|Create
+fcddacfa|e18990df|Mapa obtido: mostra os candelabros\ne os pacientes da fortaleza.
+fd80085b|6a6b1769|Cidade: Acre\n\nNome: Garnier de Naplouse\n\nTítulo: Líder dos Hospitalários\n\nLocal: Fortaleza Hospitalária
+fd99f10a|4fefa516|Memória: Investigação
+fdbbaee5|56c5805e|Sibrand - Acre
+fdc49d52|4388a327|intimidar
+fdc9000a|c8cbe83e|%1% \/ %2% cidadãos salvos\nno Distrito Médio de Damasco.
+fdf21f25|2de527bf|TORRE DE GUARDA
+fe6d77dc|d86b87ce|"Talvez eu não encontre o cúmplice, mas o próprio Masun deve estar no palco, perto do centro da aldeia. Tenho certeza de que ele vai poder me dizer o que preciso saber."
+fef95107|401e8add|Robert está no funeral de Majd\nAddin. É a hora de atacar.
+ffaf2221|63c0b57a|Marcador do Jogador
+ffbd3bb7|fa980acb|%1% \/ %2% templários eliminados.
+fff08e7f|23815479|SAIR DO TUTORIAL

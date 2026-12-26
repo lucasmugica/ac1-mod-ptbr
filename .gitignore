@@ -1,0 +1,6 @@
+backup/
+terceiros/*.asi
+terceiros/*.ini
+__pycache__/
+*.lib
+*.exp

@@ -591,31 +591,64 @@ static void cuida_pin(u8* g) {
     if (pin_alvo < 0 || pin_vez++ % 15) return;
     if (pegou(pin_alvo, le_todos())) { *(g + 0x74) &= 0xfe; anota_pin(" pin tirado, pegou ", pin_alvo); pin_visto = 0; pin_alvo = -1; pin_solto = 1; }
 }
+// Opcao 16: sem pin, o radar mostra so as nossas bolinhas (e os esconderijos, em fuga). Com pin, vale a regra de cima: so ele.
+// So onde ha bandeira ou templario; no laboratorio e nas memorias sem coleta o radar fica como o do jogo.
+// Zoom (4o numero do cabecalho do ac1-mapa.bin, em decimos: 50 = 5x): o jogo desenha em distancia / raio (+0x84, metros) x tamanho na tela
+// (+0x8c), entao basta aumentar o raio durante o desenho e devolver. So vale quando o radar esta so com as nossas bolinhas; com pin posto o
+// raio e o normal, pra chegar com precisao. O jogo tem 64 vagas de icone (1 a 60 livres) e gasta ate 2 por marcador: ficam as PERTO mais
+// proximas que faltam. Os esconderijos (tipo 7) seguem aparecendo so ate onde apareciam (1,5 x o raio normal).
+#define PERTO 26
+static float zoom = 1.0f, corta7, dist[2000];
+static u32 so_as_bolinhas(u8* r, u8* g) {
+    u32 n = *(u32*)(r + 0xbc) & 0x3fff, fora = 0, nossas = 0; Marca** l = *(Marca***)(r + 0xb8); Marca* pin = (Marca*)(g + 0x5c); static u32 ult = 0;
+    if (!(opmapa & 16) || r != rd || !rd_n || !l || !n || n > MAXR || n < rd_ini + rd_n) return 0;
+    int posto = *(g + 0x74) & 1;
+    for (u32 i = 0; i < n; i++) {
+        Marca* m = guarda[i] = l[i]; if (!m) continue;
+        if (m >= marcas + nitens && m < marcas + 2 * nitens) { nossas++; continue; }
+        if (m->tipo == 7 && corta7 > 0) {
+            float dx = *(float*)&m->x - *(float*)(g + 0xb0), dy = *(float*)&m->y - *(float*)(g + 0xb4);
+            if (dx * dx + dy * dy >= corta7 * corta7) { l[i] = NULL; fora++; continue; }
+        }
+        if (m->tipo != 7 && !(m == pin && posto)) { l[i] = NULL; fora++; }
+    }
+    if (!ult && linhas_mapa < 500) { ult = 1; linhas_mapa++; trancar(); put("MAPA "); putdec(agora()); put(" minimapa limpo, bolinhas="); putdec(nossas); put(" escondidos="); putdec(fora); put(" raio="); putdec((u32)*(float*)(r + 0x84)); put(" zoom_x10="); putdec((u32)(zoom * 10.0f + 0.5f)); fecha_linha(); destrancar(); }
+    return n;
+}
 static u32 so_o_pin(u8* r, u8* g) {   // devolve quantas posicoes foram guardadas, 0 = nao mexeu
     u32 n = *(u32*)(r + 0xbc) & 0x3fff, achou = 0, fora = 0; Marca** l = *(Marca***)(r + 0xb8); Marca* pin = (Marca*)(g + 0x5c); u8* al = mundo_atual();
     static u32 ult = 0xffffffffu;
     if ((opmapa & 8) && (*(g + 0x74) & 1) && al && pin->mundo == al && l && n && n <= MAXR) for (u32 i = 0; i < n && !achou; i++) achou = mesmo(l[i], pin);
     if (achou) for (u32 i = 0; i < n; i++) { guarda[i] = l[i]; if (l[i] && l[i]->tipo != 7 && !mesmo(l[i], pin)) { l[i] = NULL; fora++; } }
-    else if (pin_solto && l && n && n <= MAXR && !(*(g + 0x74) & 1)) {   // acabamos de tirar: some do radar antes de o jogo remontar a lista
+    else if (pin_solto && !(opmapa & 16) && l && n && n <= MAXR && !(*(g + 0x74) & 1)) {   // acabamos de tirar: some do radar antes de o jogo remontar a lista
         u32 tem = 0; for (u32 i = 0; i < n; i++) { guarda[i] = l[i]; if (l[i] == pin) { l[i] = NULL; tem = 1; } }
         if (tem) return n;
     }
     if (achou != ult && linhas_mapa < 500) { ult = achou; linhas_mapa++; trancar(); put("MAPA "); putdec(agora()); put(" pin="); putdec(achou); put(" escondidos="); putdec(fora); fecha_linha(); destrancar(); }
-    return achou ? n : 0;
+    return achou ? n : so_as_bolinhas(r, g);
 }
 static void __fastcall DesenhaRadar(void* radar, void* edx) {
-    u8* r = radar; u8* g = *pgerente;
+    u8* r = radar; u8* g = *pgerente; float raio0 = *(float*)(r + 0x84), raio = raio0; corta7 = 0;
     if (r == rd && rd_n && g && (*(u32*)(r + 0xbc) & 0x3fff) >= rd_ini + rd_n) {
         if (rd_vez++ % 30 == 0) rd_ok = le_todos();
-        Marca** l = *(Marca***)(r + 0xb8) + rd_ini; float x = *(float*)(g + 0xb0), y = *(float*)(g + 0xb4), raio = *(float*)(r + 0x84);
-        for (u32 k = 0; k < rd_n; k++) {
+        Marca** l = *(Marca***)(r + 0xb8) + rd_ini; float x = *(float*)(g + 0xb0), y = *(float*)(g + 0xb4);
+        u8* al = mundo_atual(); int posto = (*(g + 0x74) & 1) && al && ((Marca*)(g + 0x5c))->mundo == al; u32 k = 0, mostra = 0;
+        if (zoom > 1.0f && (opmapa & 16) && !posto && (*(u32*)(r + 0xbc) & 0x3fff) <= MAXR) raio = raio0 * zoom;
+        for (; k < rd_n; k++) {
             Marca* m = &marcas[nitens + rd_item + k]; if (l[k] && l[k] != m) break;   // a lista nao e mais a que montamos
             float dx = *(float*)&m->x - x, dy = *(float*)&m->y - y;
-            l[k] = dx * dx + dy * dy < raio * raio && falta(rd_item + k, rd_ok) ? m : NULL;
+            dist[k] = dx * dx + dy * dy; l[k] = dist[k] < raio * raio && falta(rd_item + k, rd_ok) ? m : NULL; if (l[k]) mostra++;
+        }
+        if (k < rd_n) raio = raio0;
+        else if (raio != raio0) {
+            corta7 = raio0 * 1.5f;
+            for (; mostra > PERTO; mostra--) { u32 pior = rd_n; for (u32 j = 0; j < rd_n; j++) if (l[j] && (pior == rd_n || dist[j] > dist[pior])) pior = j; l[pior] = NULL; }
         }
     }
     u32 n = g && *(u8**)(r + 0x50) ? (cuida_pin(g), so_o_pin(r, g)) : 0; Marca** l = *(Marca***)(r + 0xb8);
+    if (raio != raio0) *(float*)(r + 0x84) = raio;
     desenha_radar_orig(radar, edx);
+    if (raio != raio0) *(float*)(r + 0x84) = raio0;
     if (n && l == *(Marca***)(r + 0xb8)) for (u32 i = 0; i < n; i++) l[i] = guarda[i];
 }
 __asm__(".text\n.globl _nossa_visivel\n_nossa_visivel:\n  cmpl _marcas, %ecx\n  jb 1f\n  cmpl _marcas_fim, %ecx\n  jb 2f\n"
@@ -641,7 +674,7 @@ static void instala_mapa(void* eu) {
     else if (b[0] != 0x3150414Du || !b[1] || b[1] > 2000 || t != 16 + b[1] * sizeof(Item)) erro = "formato";
     pCloseHandle(f);
     if (!erro) {
-        itens = (Item*)(b + 4); nitens = b[1]; opmapa = b[2];
+        itens = (Item*)(b + 4); nitens = b[1]; opmapa = b[2]; if (b[3] > 10 && b[3] <= 200) zoom = (float)b[3] / 10.0f;
         for (u32 i = 0; i < nitens && !erro; i++) {
             if (itens[i].ind >= 128 || (itens[i].tipo != 16 && itens[i].tipo != 17) || (i && itens[i].mundo < itens[i-1].mundo)) { erro = "item"; break; }
             u32 c = 0; while (c < ncq && cq[c] != itens[i].conq) c++;

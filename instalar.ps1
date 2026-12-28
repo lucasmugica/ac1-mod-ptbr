@@ -2,7 +2,8 @@
 #   .\instalar.ps1                                             pergunta tudo
 #   .\instalar.ps1 -Pasta "D:\Steam\steamapps\common\Assassin's Creed"            PC
 #   .\instalar.ps1 -Ps5 192.168.0.10 -Porta 2121               PS5 com a Playden, por FTP
-#   -Partes traducao,legendas,mapa,indetectavel                o que instalar (padrão: traducao,legendas,mapa)
+#   -Partes traducao,legendas,mapa,minimapa,indetectavel       o que instalar (padrão: traducao,legendas,mapa)
+#      minimapa = o mapa mais o minimapa de coleta: só bandeiras e templários, mostrando 5x mais longe (esconde os ícones das missões)
 #   -Acao instalar | remover | conferir
 # O que ele garante: a binkw32.dll original é copiada para a pasta backup antes de qualquer troca, cada arquivo enviado é lido de volta e
 # comparado, e arquivo que ele não reconhece não é apagado. FECHE O JOGO antes de instalar ou remover.
@@ -16,6 +17,7 @@ $ARQ=[ordered]@{
   legendas     = @('SubtitleSynchAC1.asi','SubtitleSynchAC1.ini','subtitles.json','subtitles_secondary.json','subtitles.ttf')
   mapa         = @('ac1-mapa.bin')
   indetectavel = @('ac1-invisivel.txt') }
+$arqColeta='ac1-mapa-coleta.bin'   # vai para a pasta do jogo com o nome ac1-mapa.bin
 
 # ---------- acesso aos arquivos: pasta do PC ou FTP ----------
 function Invoke-Ftp([string[]]$a) { $ErrorActionPreference='Continue'; $r=& curl.exe -sS --connect-timeout 10 --max-time 180 --ftp-method nocwd @a 2>&1; $script:curlCod=$LASTEXITCODE; ($r | ForEach-Object { "$_" }) -join " " }
@@ -65,10 +67,11 @@ if($interativo){
   else { $Pasta=Perguntar 'Pasta do jogo (onde está o AssassinsCreed_Dx10.exe)' "C:\Program Files (x86)\Steam\steamapps\common\Assassin's Creed" }
   if(-not $Acao){ $Acao=@{'1'='instalar';'2'='remover';'3'='conferir'}[(Perguntar 'O que fazer? 1 = instalar, 2 = remover tudo, 3 = só conferir' '1')] }
   if($Acao -eq 'instalar' -and -not $Partes){
-    $l=@(); foreach($p in @(@('traducao','Tradução dos menus e tutoriais','s'),@('legendas','Legendas em português','s'),@('mapa','Bandeiras e templários no mapa','s'),@('indetectavel','Indetectável (cheat: guardas não te notam)','n'))){ if((Perguntar "$($p[1])? s/n" $p[2]) -match '^[sSyY]'){ $l+=$p[0] } }
+    $l=@(); foreach($p in @(@('traducao','Tradução dos menus e tutoriais','s'),@('legendas','Legendas em português','s'),@('mapa','Bandeiras e templários no mapa','s'),@('indetectavel','Indetectável (cheat: guardas não te notam)','n'))){ if((Perguntar "$($p[1])? s/n" $p[2]) -match '^[sSyY]'){ $l+=$p[0]; if($p[0] -eq 'mapa' -and (Perguntar '  Minimapa só com bandeiras e templários, 5x mais longe? Esconde os ícones das missões, bom para depois de zerar. s/n' 'n') -match '^[sSyY]'){ $l+='minimapa' } } }
     $Partes=$l -join ',' } }
 if(-not $Acao){ $Acao='instalar' }; if(-not $PSBoundParameters.ContainsKey('Partes') -and -not $interativo){ $Partes='traducao,legendas,mapa' }
-$sel=@($Partes -split '[,; ]+' | Where-Object { $_ }); foreach($p in $sel){ if(-not $ARQ.Contains($p)){ throw "parte desconhecida: $p (use $($ARQ.Keys -join ', '))" } }
+$sel=@($Partes -split '[,; ]+' | Where-Object { $_ }); $coleta=$sel -contains 'minimapa'; $sel=@($sel | Where-Object { $_ -ne 'minimapa' }); if($coleta -and $sel -notcontains 'mapa'){ $sel+='mapa' }
+foreach($p in $sel){ if(-not $ARQ.Contains($p)){ throw "parte desconhecida: $p (use $($ARQ.Keys -join ', '), minimapa)" } }
 
 try {
   # ---------- achar a pasta ----------
@@ -87,18 +90,18 @@ try {
   "binkw32.dll: $b | binkw32_orig.dll: $o"
 
   if($Acao -eq 'conferir'){
-    foreach($p in $ARQ.Keys){ foreach($n in $ARQ[$p]){ $f=Ler $n; "  {0,-13}{1,-28}{2}" -f $p,$n,$(if(-not $f){'não instalado'}elseif((Hash $f) -eq (Hash (Join-Path $pac $n))){'instalado'}else{'outra versão'}) } }
+    foreach($p in $ARQ.Keys){ foreach($n in $ARQ[$p]){ $f=Ler $n; "  {0,-13}{1,-28}{2}" -f $p,$n,$(if(-not $f){'não instalado'}elseif((Hash $f) -eq (Hash (Join-Path $pac $n))){'instalado'}elseif($n -eq 'ac1-mapa.bin' -and (Hash $f) -eq (Hash (Join-Path $pac $arqColeta))){'instalado, com o minimapa de coleta'}else{'outra versão'}) } }
     "  {0,-13}{1,-28}{2}" -f 'controle','EaglePatchAC1.asi',$(if(Ler 'EaglePatchAC1.asi'){'instalado'}else{'não instalado'})
   }
   elseif($Acao -eq 'instalar'){
     if($b -eq 'mod'){ if($o -ne 'original'){ throw 'a binkw32.dll do mod está lá, mas a original (binkw32_orig.dll) não. Recupere pela Steam (Verificar integridade) e rode de novo' } }
     elseif($b -eq 'original'){ Guardar $fb 'binkw32.dll'; if((Hash $fo) -ne (Hash $fb)){ if($fo){ Guardar $fo 'binkw32_orig.dll'; Apagar 'binkw32_orig.dll' }; Enviar $fb 'binkw32_orig.dll' } }
     else { throw "a binkw32.dll dessa pasta é $b (outro mod ou outra versão do jogo). Não mexi em nada" }
-    foreach($p in $sel){ foreach($n in $ARQ[$p]){ Trocar (Join-Path $pac $n) $n } }
+    foreach($p in $sel){ foreach($n in $ARQ[$p]){ $l=if($coleta -and $n -eq 'ac1-mapa.bin'){ $arqColeta } else { $n }; Trocar (Join-Path $pac $l) $n } }
     foreach($n in 'EaglePatchAC1.asi','EaglePatchAC1.ini'){ $l=Join-Path $aqui "terceiros\$n"; if(Test-Path -LiteralPath $l){ if($n -like '*.ini' -and (Ler $n)){ "  $n mantido como está" } else { Trocar $l $n } } }
     Trocar (Join-Path $pac 'binkw32.dll') 'binkw32.dll'          # por último: só entra quando o resto já está no lugar
     if((Tipo (Ler 'binkw32.dll')) -ne 'mod' -or (Tipo (Ler 'binkw32_orig.dll')) -ne 'original'){ throw 'a conferência final falhou' }
-    ''; "PRONTO. Instalado: $($sel -join ', ')."
+    ''; "PRONTO. Instalado: $($sel -join ', ')$(if($coleta){', minimapa de coleta'})."
     if(-not (Ler 'EaglePatchAC1.asi')){ 'Controle: o EaglePatchAC1 não está na pasta. Sem ele o controle pode não funcionar, veja o README.' }
   }
   else {
@@ -108,7 +111,7 @@ try {
       try { Renomear 'binkw32_orig.dll' 'binkw32.dll' } catch { Renomear 'binkw32.dll.mod' 'binkw32.dll'; throw }
       if((Tipo (Ler 'binkw32.dll')) -ne 'original'){ throw 'a conferência falhou' }; Apagar 'binkw32.dll.mod'; '  binkw32.dll original de volta' }
     elseif($b -ne 'original'){ throw "a binkw32.dll dessa pasta é $b. Não mexi em nada" }
-    foreach($p in $ARQ.Keys){ foreach($n in $ARQ[$p]){ $f=Ler $n; if($f){ if((Hash $f) -ne (Hash (Join-Path $pac $n))){ Guardar $f $n }; Apagar $n; "  $n removido" } } }
+    foreach($p in $ARQ.Keys){ foreach($n in $ARQ[$p]){ $f=Ler $n; if($f){ if((Hash $f) -ne (Hash (Join-Path $pac $n)) -and -not ($n -eq 'ac1-mapa.bin' -and (Hash $f) -eq (Hash (Join-Path $pac $arqColeta)))){ Guardar $f $n }; Apagar $n; "  $n removido" } } }
     ''; 'PRONTO. O jogo voltou ao original. O EaglePatchAC1, se estiver na pasta, foi mantido.'
   }
 }

@@ -9,6 +9,7 @@ Um pacote para o **Assassin's Creed: Director's Cut** (Steam), o primeiro jogo, 
 | **Tradução pt-BR** | Menus, tutoriais, missões, cartas e e-mails em português |
 | **Legendas pt-BR** | O jogo original não tem legenda nenhuma. Aqui as conversas e as falas de rua ganham legenda em português |
 | **Colecionáveis no mapa** | As 420 bandeiras e os 60 templários aparecem no mapa do próprio jogo e somem conforme você pega |
+| **Minimapa de coleta** (opcional) | O minimapa mostra só bandeiras e templários, e enxerga 5x mais longe |
 | **Indetectável** (opcional) | Os guardas não te notam. Liga e desliga segurando L3 + R3 |
 
 Cada parte funciona sozinha: instale só o que quiser. Nada altera o seu save.
@@ -45,6 +46,7 @@ O instalador guarda a sua `binkw32.dll` original na pasta `backup`, confere cada
 | Tradução | `ac1-ptbr.bin` |
 | Legendas | `SubtitleSynchAC1.asi`, `SubtitleSynchAC1.ini`, `subtitles.json`, `subtitles_secondary.json`, `subtitles.ttf` |
 | Mapa | `ac1-mapa.bin` |
+| Mapa com o minimapa de coleta | `ac1-mapa-coleta.bin`, renomeado para `ac1-mapa.bin` (um ou outro, não os dois) |
 | Indetectável | `ac1-invisivel.txt` |
 
 3. Controle: copie também os dois arquivos do EaglePatchAC1 para a pasta do jogo. Não precisa do ASI Loader, a `binkw32.dll` daqui já carrega ele.
@@ -67,6 +69,14 @@ Pasta do jogo na Playden: `/data/playden/games/15100` (memória do console) ou `
 As marcas próximas também aparecem no minimapa. A do templário mostra onde ele nasce, então ele pode estar alguns metros ao lado. Ponha o Marcador do Jogador (X no controle) em cima de uma marca para seguir a direção.
 
 **Minimapa limpo.** Com um marcador posto, o minimapa mostra só ele e esconde os outros ícones. Ao pegar a bandeira ou matar o templário marcado, o marcador some sozinho e os outros ícones voltam. Para desligar isso, rode `python fonte/mapa/gerar-mapa.py 3` e instale de novo.
+
+**Minimapa de coleta.** Para caçar o que falta depois de zerar. No instalador, responda "s" na pergunta do minimapa. Aí ele:
+
+- mostra só as bandeiras e os templários que faltam, sem os ícones das missões (os esconderijos ainda aparecem quando você está fugindo);
+- enxerga 5x mais longe que o normal, com até 26 marcas, sempre as mais próximas;
+- volta ao zoom normal quando você põe um marcador, para chegar no lugar certo.
+
+O mapa grande continua igual, com todas as missões. Para outro zoom, de 1 a 20, rode por exemplo `python fonte/mapa/gerar-mapa.py 27 8` e instale de novo. Para voltar ao minimapa normal, instale de novo respondendo "n".
 
 ![Só os templários no mapa](imagens/mapa-templarios.jpg)
 
